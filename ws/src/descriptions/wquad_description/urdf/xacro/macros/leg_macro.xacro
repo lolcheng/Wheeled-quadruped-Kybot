@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="leg"
+               params="side hip_origin hip_axis hip_limit_lower hip_limit_upper
+                       thigh_origin thigh_rpy thigh_axis thigh_lower thigh_upper
+                       calf_origin calf_rpy calf_axis calf_lower calf_upper
+                       foot_origin foot_axis
+                       mesh_prefix color
+                       hip_inertia thigh_inertia calf_inertia foot_inertia">
+
+    <!-- hip_link -->
+    <link name="${side}_hip_link">
+      <xacro:inertia_block ${hip_inertia}/>
+      <xacro:mesh_visual file="package://W100/meshes/${mesh_prefix}_hip_link.STL" color="${color}"/>
+      <xacro:mesh_collision file="package://W100/meshes/${mesh_prefix}_hip_link.STL"/>
+    </link>
+
+    <joint name="${side}_hip_joint" type="revolute">
+      <origin xyz="${hip_origin}" rpy="0 0 0"/>
+      <parent link="base_link"/>
+      <child link="${side}_hip_link"/>
+      <axis xyz="${hip_axis}"/>
+      <limit lower="${hip_limit_lower}" upper="${hip_limit_upper}" effort="180" velocity="18"/>
+    </joint>
+
+    <!-- thigh_link -->
+    <link name="${side}_thigh_link">
+      <xacro:inertia_block ${thigh_inertia}/>
+      <xacro:mesh_visual file="package://W100/meshes/${mesh_prefix}_thigh_link.STL" color="${color}"/>
+      <xacro:mesh_collision file="package://W100/meshes/${mesh_prefix}_thigh_link.STL"/>
+    </link>
+
+    <joint name="${side}_thigh_joint" type="revolute">
+      <origin xyz="${thigh_origin}" rpy="${thigh_rpy}"/>
+      <parent link="${side}_hip_link"/>
+      <child link="${side}_thigh_link"/>
+      <axis xyz="${thigh_axis}"/>
+      <limit lower="${thigh_lower}" upper="${thigh_upper}" effort="180" velocity="18"/>
+    </joint>
+
+    <!-- calf_link -->
+    <link name="${side}_calf_link">
+      <xacro:inertia_block ${calf_inertia}/>
+      <xacro:mesh_visual file="package://W100/meshes/${mesh_prefix}_calf_link.STL" color="${color}"/>
+      <xacro:mesh_collision file="package://W100/meshes/${mesh_prefix}_calf_link.STL"/>
+    </link>
+
+    <joint name="${side}_calf_joint" type="revolute">
+      <origin xyz="${calf_origin}" rpy="${calf_rpy}"/>
+      <parent link="${side}_thigh_link"/>
+      <child link="${side}_calf_link"/>
+      <axis xyz="${calf_axis}"/>
+      <limit lower="${calf_lower}" upper="${calf_upper}" effort="318" velocity="10"/>
+    </joint>
+
+    <!-- foot_link -->
+    <link name="${side}_foot_link">
+      <xacro:inertia_block ${foot_inertia}/>
+      <xacro:mesh_visual file="package://W100/meshes/${mesh_prefix}_foot_link.STL" color="${color}"/>
+      <xacro:mesh_collision file="package://W100/meshes/${mesh_prefix}_foot_link.STL"/>
+    </link>
+
+    <joint name="${side}_foot_joint" type="continuous">
+      <origin xyz="${foot_origin}" rpy="0 0 0"/>
+      <parent link="${side}_calf_link"/>
+      <child link="${side}_foot_link"/>
+      <axis xyz="${foot_axis}"/>
+      <limit effort="84" velocity="17"/>
+    </joint>
+
+  </xacro:macro>
+
+</robot>

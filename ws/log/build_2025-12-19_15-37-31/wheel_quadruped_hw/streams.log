@@ -1,0 +1,28 @@
+[0.011s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw -- -j16 -l16
+[0.038s] [100%] Built target wheel_quadruped_hw
+[0.042s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw -- -j16 -l16
+[0.048s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw
+[0.049s] -- Install configuration: ""
+[0.049s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/wquad_hw_plugin.xml
+[0.050s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/libwheel_quadruped_hw.so
+[0.051s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include
+[0.051s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include/wheel_quadruped_hw
+[0.051s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include/wheel_quadruped_hw/wquad_system.hpp
+[0.052s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/wquad_hw_plugin.xml
+[0.052s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/package_run_dependencies/wheel_quadruped_hw
+[0.052s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/parent_prefix_path/wheel_quadruped_hw
+[0.052s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/ament_prefix_path.sh
+[0.052s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/ament_prefix_path.dsv
+[0.053s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/path.sh
+[0.053s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/path.dsv
+[0.053s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.bash
+[0.053s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.sh
+[0.054s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.zsh
+[0.054s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.dsv
+[0.054s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.dsv
+[0.054s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/packages/wheel_quadruped_hw
+[0.054s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/wheel_quadruped_hw
+[0.055s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/cmake/wheel_quadruped_hwConfig.cmake
+[0.055s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/cmake/wheel_quadruped_hwConfig-version.cmake
+[0.055s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.xml
+[0.065s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw

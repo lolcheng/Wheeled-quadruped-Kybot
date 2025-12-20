@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<library path="imu_hw_interface">
+  <class
+    name="imu_hw_interface/ImuSensor"
+    type="imu_hw_interface::ImuSensor"
+    base_class_type="hardware_interface::SensorInterface">
+    <description>
+      Wheel quadruped hardware interface.
+    </description>
+  </class>
+</library>

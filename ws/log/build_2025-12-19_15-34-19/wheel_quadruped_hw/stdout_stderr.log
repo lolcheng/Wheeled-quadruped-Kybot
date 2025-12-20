@@ -1,0 +1,24 @@
+[100%] Built target wheel_quadruped_hw
+-- Install configuration: ""
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/wquad_hw_plugin.xml
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/libwheel_quadruped_hw.so
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include/wheel_quadruped_hw
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/include/wheel_quadruped_hw/wquad_system.hpp
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/wquad_hw_plugin.xml
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/package_run_dependencies/wheel_quadruped_hw
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/parent_prefix_path/wheel_quadruped_hw
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/ament_prefix_path.sh
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/path.sh
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/environment/path.dsv
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.bash
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.sh
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.zsh
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/local_setup.dsv
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.dsv
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/packages/wheel_quadruped_hw
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/wheel_quadruped_hw
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/cmake/wheel_quadruped_hwConfig.cmake
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/cmake/wheel_quadruped_hwConfig-version.cmake
+-- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.xml

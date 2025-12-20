@@ -1,0 +1,37 @@
+
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:leg
+    side="RR"
+    mesh_prefix="RR"
+
+    color="0.8 0.82 0.93 1"
+
+    hip_origin="-0.3615 -0.104 0"
+    hip_axis="1 0 0"
+    hip_limit_lower="-0.524"
+    hip_limit_upper="0.262"
+
+    thigh_origin="0 -0.1226 0"
+    thigh_rpy="0 -0.32537 0"
+    thigh_axis="0 1 0"
+    thigh_lower="-1.36"
+    thigh_upper="2"
+
+    calf_origin="0 0 -0.3"
+    calf_rpy="0 0.61087 0"
+    calf_axis="0 1 0"
+    calf_lower="-2.58"
+    calf_upper="-0.61"
+
+    foot_origin="0 0 -0.305"
+    foot_axis="0 1 0"
+
+    hip_inertia="mass:=3.2495661 ixx:=0.0058345 ixy:=-0.000969 ixz:=-0.000029 iyy:=0.0071138 iyz:=0.0000062 izz:=0.0068347 ox:=-0.014066 oy:=0.030104 oz:=0.00053843"
+    thigh_inertia="mass:=5.2490775 ixx:=0.0444058 ixy:=-0.0011607 ixz:=0.0032091 iyy:=0.0398767 iyz:=-0.0088316 izz:=0.0135092 ox:=-0.0065131 oy:=0.041165 oz:=0.059917"
+    calf_inertia="mass:=2.4417582 ixx:=0.0274102 ixy:=-0.0002278 ixz:=0.0022812 iyy:=0.0275514 iyz:=0.0011404 izz:=0.0031826 ox:=0.0048976 oy:=0.010904 oz:=0.22859"
+    foot_inertia="mass:=1.3361327 ixx:=0.0058728 ixy:=0 ixz:=0 iyy:=0.0112301 iyz:=0 izz:=0.0058728 ox:=0 oy:=-0.030811 oz:=0"
+  />
+
+</robot>

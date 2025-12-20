@@ -1,0 +1,687 @@
+[0.083s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.084s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7fcdb6661f90>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fcdb6661810>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fcdb6661810>>, mixin_verb=('build',))
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.202s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kybot/zhangy/my_wquad/ws'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.203s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'ros'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['cmake', 'python']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'cmake'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'python'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extensions ['python_setup_py']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons) by extension 'python_setup_py'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/ecat_common) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'src/commons/ecat_common' with type 'ros.ament_cmake' and name 'ecat_common'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extensions ['colcon_pkg']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/commons/imu_common) by extension 'ros'
+[0.238s] DEBUG:colcon.colcon_core.package_identification:Package 'src/commons/imu_common' with type 'ros.ament_cmake' and name 'imu_common'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers) by extension 'python_setup_py'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/controllers/simple_test_controller) by extension 'ros'
+[0.239s] DEBUG:colcon.colcon_core.package_identification:Package 'src/controllers/simple_test_controller' with type 'ros.ament_cmake' and name 'simple_test_controller'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'ros'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['cmake', 'python']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'cmake'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'python'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extensions ['python_setup_py']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/descriptions/wquad_description) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'src/descriptions/wquad_description' with type 'ros.ament_cmake' and name 'wquad_description'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['ignore', 'ignore_ament_install']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'ignore'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'ignore_ament_install'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['colcon_pkg']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'colcon_pkg'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['colcon_meta']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'colcon_meta'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['ros']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'ros'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['cmake', 'python']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'cmake'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'python'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extensions ['python_setup_py']
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers) by extension 'python_setup_py'
+[0.240s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'cmake'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/ethercat_wquad) by extension 'python'
+[0.242s] DEBUG:colcon.colcon_core.package_identification:Package 'src/drivers/ethercat_wquad' with type 'cmake' and name 'ethercat_wquad'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'ros'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extensions ['cmake', 'python']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/drivers/forsense_imu) by extension 'python'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/drivers/forsense_imu' with type 'cmake' and name 'forsense_imu'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'python'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extensions ['python_setup_py']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares) by extension 'python_setup_py'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extension 'ignore_ament_install'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/imu_hw_interface) by extension 'ros'
+[0.244s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hardwares/imu_hw_interface' with type 'ros.ament_cmake' and name 'imu_hw_interface'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/leg_ctrl_node) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hardwares/leg_ctrl_node' with type 'ros.ament_cmake' and name 'leg_ctrl_node'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/hardwares/wheel_quadruped_hw) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hardwares/wheel_quadruped_hw' with type 'ros.ament_cmake' and name 'wheel_quadruped_hw'
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.263s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 9 installed packages in /home/kybot/zhangy/my_wquad/ws/install
+[0.264s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 364 installed packages in /opt/ros/humble
+[0.265s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_target' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ecat_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] DEBUG:colcon.colcon_core.verb:Building package 'ecat_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/ecat_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/ecat_common', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/commons/ecat_common', 'symlink_install': False, 'test_result_base': None}
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_target' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_clean_cache' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_clean_first' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'cmake_force_configure' from command line to 'False'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'ament_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'catkin_cmake_args' from command line to 'None'
+[0.293s] Level 5:colcon.colcon_core.verb:set package 'ethercat_wquad' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.293s] DEBUG:colcon.colcon_core.verb:Building package 'ethercat_wquad' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/drivers/ethercat_wquad', 'symlink_install': False, 'test_result_base': None}
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'forsense_imu' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'forsense_imu' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu', 'symlink_install': False, 'test_result_base': None}
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'imu_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'imu_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/imu_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/imu_common', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/commons/imu_common', 'symlink_install': False, 'test_result_base': None}
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_target' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'simple_test_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.294s] DEBUG:colcon.colcon_core.verb:Building package 'simple_test_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/simple_test_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/controllers/simple_test_controller', 'symlink_install': False, 'test_result_base': None}
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_target' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'wquad_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.295s] DEBUG:colcon.colcon_core.verb:Building package 'wquad_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/wquad_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/wquad_description', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/descriptions/wquad_description', 'symlink_install': False, 'test_result_base': None}
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_target' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'imu_hw_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.295s] DEBUG:colcon.colcon_core.verb:Building package 'imu_hw_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/hardwares/imu_hw_interface', 'symlink_install': False, 'test_result_base': None}
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_target' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_clean_cache' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_clean_first' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'cmake_force_configure' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'ament_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'catkin_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'leg_ctrl_node' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.295s] DEBUG:colcon.colcon_core.verb:Building package 'leg_ctrl_node' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node', 'symlink_install': False, 'test_result_base': None}
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_target' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_clean_cache' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_clean_first' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'cmake_force_configure' from command line to 'False'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'ament_cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'catkin_cmake_args' from command line to 'None'
+[0.296s] Level 5:colcon.colcon_core.verb:set package 'wheel_quadruped_hw' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.296s] DEBUG:colcon.colcon_core.verb:Building package 'wheel_quadruped_hw' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw', 'merge_install': False, 'path': '/home/kybot/zhangy/my_wquad/ws/src/hardwares/wheel_quadruped_hw', 'symlink_install': False, 'test_result_base': None}
+[0.296s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.297s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.297s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/commons/ecat_common' with build type 'ament_cmake'
+[0.297s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/commons/ecat_common'
+[0.298s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.298s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.298s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.301s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/commons/imu_common' with build type 'ament_cmake'
+[0.301s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/commons/imu_common'
+[0.301s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.301s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.306s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/drivers/ethercat_wquad'
+[0.306s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.306s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.311s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu'
+[0.311s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.311s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.316s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/controllers/simple_test_controller' with build type 'ament_cmake'
+[0.316s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/controllers/simple_test_controller'
+[0.317s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.317s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.322s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/descriptions/wquad_description' with build type 'ament_cmake'
+[0.322s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/descriptions/wquad_description'
+[0.322s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.322s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.329s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ecat_common -- -j16 -l16
+[0.335s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_common -- -j16 -l16
+[0.337s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad -- -j16 -l16
+[0.339s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16
+[0.345s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/simple_test_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/simple_test_controller -- -j16 -l16
+[0.352s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad -- -j16 -l16
+[0.369s] WARNING:colcon.colcon_cmake.task.cmake.build:Could not run installation step for package 'ethercat_wquad' because it has no 'install' target
+[0.369s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ethercat_wquad)
+[0.376s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad' for CMake module files
+[0.377s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad' for CMake config files
+[0.378s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/bin'
+[0.378s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/lib/pkgconfig/ethercat_wquad.pc'
+[0.379s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/lib/python3.10/site-packages'
+[0.379s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/bin'
+[0.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/ethercat_wquad/package.ps1'
+[0.381s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/ethercat_wquad/package.dsv'
+[0.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/ethercat_wquad/package.sh'
+[0.382s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/ethercat_wquad/package.bash'
+[0.383s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/ethercat_wquad/package.zsh'
+[0.383s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/ethercat_wquad/share/colcon-core/packages/ethercat_wquad)
+[0.385s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_common -- -j16 -l16
+[0.391s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_common
+[0.392s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+[0.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ecat_common -- -j16 -l16
+[0.395s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/ecat_common
+[0.399s] WARNING:colcon.colcon_cmake.task.cmake.build:Could not run installation step for package 'forsense_imu' because it has no 'install' target
+[0.399s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(forsense_imu)
+[0.399s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu' for CMake module files
+[0.400s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu' for CMake config files
+[0.401s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/bin'
+[0.401s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/lib/pkgconfig/forsense_imu.pc'
+[0.401s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/lib/python3.10/site-packages'
+[0.401s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/bin'
+[0.401s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/forsense_imu/package.ps1'
+[0.402s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/forsense_imu/package.dsv'
+[0.402s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/forsense_imu/package.sh'
+[0.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/forsense_imu/package.bash'
+[0.403s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/forsense_imu/package.zsh'
+[0.403s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/forsense_imu/share/colcon-core/packages/forsense_imu)
+[0.404s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_common)
+[0.404s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common' for CMake module files
+[0.405s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common' for CMake config files
+[0.406s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_common', 'cmake_prefix_path')
+[0.406s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.ps1'
+[0.407s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.dsv'
+[0.408s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.sh'
+[0.409s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/bin'
+[0.409s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/lib/pkgconfig/imu_common.pc'
+[0.409s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/lib/python3.10/site-packages'
+[0.410s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/bin'
+[0.410s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.ps1'
+[0.410s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.dsv'
+[0.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.sh'
+[0.411s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.bash'
+[0.412s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.zsh'
+[0.412s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/colcon-core/packages/imu_common)
+[0.412s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_common)
+[0.413s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common' for CMake module files
+[0.413s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common' for CMake config files
+[0.414s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_common', 'cmake_prefix_path')
+[0.415s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.ps1'
+[0.416s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.dsv'
+[0.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/simple_test_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/simple_test_controller -- -j16 -l16
+[0.418s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/hook/cmake_prefix_path.sh'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/bin'
+[0.420s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/lib/pkgconfig/imu_common.pc'
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/lib/python3.10/site-packages'
+[0.421s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_common/bin'
+[0.422s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.ps1'
+[0.422s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.dsv'
+[0.423s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.sh'
+[0.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/simple_test_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/simple_test_controller
+[0.424s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16
+[0.424s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.bash'
+[0.425s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_common
+[0.425s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/imu_common/package.zsh'
+[0.426s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/imu_common/share/colcon-core/packages/imu_common)
+[0.427s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/imu_hw_interface' with build type 'ament_cmake'
+[0.427s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/imu_hw_interface'
+[0.427s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.427s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.433s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wquad_description)
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description' for CMake module files
+[0.433s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+[0.433s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description' for CMake config files
+[0.434s] Level 1:colcon.colcon_core.shell:create_environment_hook('wquad_description', 'cmake_prefix_path')
+[0.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.ps1'
+[0.434s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.dsv'
+[0.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.sh'
+[0.435s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/bin'
+[0.435s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/lib/pkgconfig/wquad_description.pc'
+[0.435s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/lib/python3.10/site-packages'
+[0.435s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/bin'
+[0.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.ps1'
+[0.436s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.dsv'
+[0.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.sh'
+[0.436s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.bash'
+[0.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.zsh'
+[0.437s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/colcon-core/packages/wquad_description)
+[0.437s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wquad_description)
+[0.437s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description' for CMake module files
+[0.438s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description' for CMake config files
+[0.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('wquad_description', 'cmake_prefix_path')
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.ps1'
+[0.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.dsv'
+[0.439s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/hook/cmake_prefix_path.sh'
+[0.439s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/bin'
+[0.439s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/lib/pkgconfig/wquad_description.pc'
+[0.439s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/lib/python3.10/site-packages'
+[0.439s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/bin'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.ps1'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.dsv'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.sh'
+[0.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.bash'
+[0.441s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.zsh'
+[0.441s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/colcon-core/packages/wquad_description)
+[0.441s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ecat_common)
+[0.441s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common' for CMake module files
+[0.442s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/ecat_common
+[0.442s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common' for CMake config files
+[0.442s] Level 1:colcon.colcon_core.shell:create_environment_hook('ecat_common', 'cmake_prefix_path')
+[0.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.ps1'
+[0.443s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.dsv'
+[0.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.sh'
+[0.444s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/bin'
+[0.444s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/lib/pkgconfig/ecat_common.pc'
+[0.444s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/lib/python3.10/site-packages'
+[0.444s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/bin'
+[0.444s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.ps1'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.dsv'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.sh'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.bash'
+[0.445s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.zsh'
+[0.446s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/colcon-core/packages/ecat_common)
+[0.446s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ecat_common)
+[0.446s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common' for CMake module files
+[0.446s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common' for CMake config files
+[0.447s] Level 1:colcon.colcon_core.shell:create_environment_hook('ecat_common', 'cmake_prefix_path')
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.ps1'
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.dsv'
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/hook/cmake_prefix_path.sh'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/bin'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/lib/pkgconfig/ecat_common.pc'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/lib/python3.10/site-packages'
+[0.448s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/bin'
+[0.448s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.ps1'
+[0.448s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.dsv'
+[0.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.sh'
+[0.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.bash'
+[0.449s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/package.zsh'
+[0.450s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/colcon-core/packages/ecat_common)
+[0.450s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_test_controller)
+[0.450s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller' for CMake module files
+[0.451s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller' for CMake config files
+[0.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/simple_test_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/simple_test_controller
+[0.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_test_controller', 'cmake_prefix_path')
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.ps1'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.dsv'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.sh'
+[0.452s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/bin'
+[0.452s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/lib/pkgconfig/simple_test_controller.pc'
+[0.452s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/lib/python3.10/site-packages'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/bin'
+[0.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.ps1'
+[0.453s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.dsv'
+[0.453s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.sh'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.bash'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.zsh'
+[0.454s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/colcon-core/packages/simple_test_controller)
+[0.454s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(simple_test_controller)
+[0.455s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller' for CMake module files
+[0.455s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller' for CMake config files
+[0.455s] Level 1:colcon.colcon_core.shell:create_environment_hook('simple_test_controller', 'cmake_prefix_path')
+[0.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.ps1'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.dsv'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/hook/cmake_prefix_path.sh'
+[0.456s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/bin'
+[0.456s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/lib/pkgconfig/simple_test_controller.pc'
+[0.456s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/lib/python3.10/site-packages'
+[0.457s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/bin'
+[0.457s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.ps1'
+[0.457s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.dsv'
+[0.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.sh'
+[0.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.bash'
+[0.458s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/simple_test_controller/package.zsh'
+[0.458s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller/share/colcon-core/packages/simple_test_controller)
+[0.459s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node' with build type 'ament_cmake'
+[0.459s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node'
+[0.459s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.459s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.462s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/wheel_quadruped_hw' with build type 'ament_cmake'
+[0.462s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/zhangy/my_wquad/ws/src/hardwares/wheel_quadruped_hw'
+[0.463s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.463s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.468s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface -- -j16 -l16
+[0.471s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node -- -j16 -l16
+[0.473s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw -- -j16 -l16
+[0.500s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node -- -j16 -l16
+[0.502s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node
+[0.505s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw -- -j16 -l16
+[0.507s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(leg_ctrl_node)
+[0.507s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node' for CMake module files
+[0.508s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node' for CMake config files
+[0.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('leg_ctrl_node', 'cmake_prefix_path')
+[0.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.ps1'
+[0.510s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.dsv'
+[0.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw
+[0.511s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.sh'
+[0.511s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node
+[0.511s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/bin'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/pkgconfig/leg_ctrl_node.pc'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/python3.10/site-packages'
+[0.512s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/bin'
+[0.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.ps1'
+[0.514s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.dsv'
+[0.515s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.sh'
+[0.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.bash'
+[0.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.zsh'
+[0.517s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/colcon-core/packages/leg_ctrl_node)
+[0.518s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(leg_ctrl_node)
+[0.518s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node' for CMake module files
+[0.519s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node' for CMake config files
+[0.519s] Level 1:colcon.colcon_core.shell:create_environment_hook('leg_ctrl_node', 'cmake_prefix_path')
+[0.520s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.ps1'
+[0.520s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.dsv'
+[0.521s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/hook/cmake_prefix_path.sh'
+[0.521s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib'
+[0.521s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/bin'
+[0.522s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/pkgconfig/leg_ctrl_node.pc'
+[0.522s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/python3.10/site-packages'
+[0.522s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/bin'
+[0.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.ps1'
+[0.523s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.dsv'
+[0.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.sh'
+[0.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.bash'
+[0.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.zsh'
+[0.525s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/colcon-core/packages/leg_ctrl_node)
+[0.526s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheel_quadruped_hw)
+[0.527s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw' for CMake module files
+[0.528s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wheel_quadruped_hw
+[0.528s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw' for CMake config files
+[0.529s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheel_quadruped_hw', 'cmake_prefix_path')
+[0.529s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.ps1'
+[0.530s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.dsv'
+[0.530s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.sh'
+[0.531s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib'
+[0.531s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheel_quadruped_hw', 'ld_library_path_lib')
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.ps1'
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.dsv'
+[0.532s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.sh'
+[0.533s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/bin'
+[0.533s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/pkgconfig/wheel_quadruped_hw.pc'
+[0.533s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/python3.10/site-packages'
+[0.533s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/bin'
+[0.533s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.ps1'
+[0.533s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.dsv'
+[0.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.sh'
+[0.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.bash'
+[0.534s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.zsh'
+[0.535s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/colcon-core/packages/wheel_quadruped_hw)
+[0.535s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wheel_quadruped_hw)
+[0.535s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw' for CMake module files
+[0.535s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw' for CMake config files
+[0.535s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheel_quadruped_hw', 'cmake_prefix_path')
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.ps1'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.dsv'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/cmake_prefix_path.sh'
+[0.536s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib'
+[0.536s] Level 1:colcon.colcon_core.shell:create_environment_hook('wheel_quadruped_hw', 'ld_library_path_lib')
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.ps1'
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.dsv'
+[0.537s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/hook/ld_library_path_lib.sh'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/bin'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/pkgconfig/wheel_quadruped_hw.pc'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/lib/python3.10/site-packages'
+[0.538s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/bin'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.ps1'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.dsv'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.sh'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.bash'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/wheel_quadruped_hw/package.zsh'
+[0.539s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw/share/colcon-core/packages/wheel_quadruped_hw)
+[1.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface -- -j16 -l16
+[1.582s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface
+[1.588s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_hw_interface)
+[1.588s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface' for CMake module files
+[1.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface
+[1.589s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface' for CMake config files
+[1.590s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hw_interface', 'cmake_prefix_path')
+[1.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.ps1'
+[1.590s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.dsv'
+[1.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.sh'
+[1.591s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib'
+[1.591s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hw_interface', 'ld_library_path_lib')
+[1.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.ps1'
+[1.591s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.dsv'
+[1.592s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.sh'
+[1.592s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/bin'
+[1.592s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/pkgconfig/imu_hw_interface.pc'
+[1.592s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/python3.10/site-packages'
+[1.592s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/bin'
+[1.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.ps1'
+[1.593s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.dsv'
+[1.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.sh'
+[1.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.bash'
+[1.594s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.zsh'
+[1.595s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/colcon-core/packages/imu_hw_interface)
+[1.595s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_hw_interface)
+[1.595s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface' for CMake module files
+[1.595s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface' for CMake config files
+[1.596s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hw_interface', 'cmake_prefix_path')
+[1.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.ps1'
+[1.596s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.dsv'
+[1.596s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/cmake_prefix_path.sh'
+[1.597s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib'
+[1.597s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_hw_interface', 'ld_library_path_lib')
+[1.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.ps1'
+[1.597s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.dsv'
+[1.597s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/hook/ld_library_path_lib.sh'
+[1.598s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/bin'
+[1.598s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/pkgconfig/imu_hw_interface.pc'
+[1.598s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/python3.10/site-packages'
+[1.598s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/bin'
+[1.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.ps1'
+[1.598s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.dsv'
+[1.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.sh'
+[1.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.bash'
+[1.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.zsh'
+[1.600s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/colcon-core/packages/imu_hw_interface)
+[1.600s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.600s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.600s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.600s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.605s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.605s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.605s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.611s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.611s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/zhangy/my_wquad/ws/install/local_setup.ps1'
+[1.612s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kybot/zhangy/my_wquad/ws/install/_local_setup_util_ps1.py'
+[1.613s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/zhangy/my_wquad/ws/install/setup.ps1'
+[1.614s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/zhangy/my_wquad/ws/install/local_setup.sh'
+[1.614s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kybot/zhangy/my_wquad/ws/install/_local_setup_util_sh.py'
+[1.615s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/zhangy/my_wquad/ws/install/setup.sh'
+[1.616s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/zhangy/my_wquad/ws/install/local_setup.bash'
+[1.616s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/zhangy/my_wquad/ws/install/setup.bash'
+[1.617s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/zhangy/my_wquad/ws/install/local_setup.zsh'
+[1.618s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/zhangy/my_wquad/ws/install/setup.zsh'

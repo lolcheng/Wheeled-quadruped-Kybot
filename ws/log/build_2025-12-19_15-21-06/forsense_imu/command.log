@@ -1,0 +1,4 @@
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/forsense_imu
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/forsense_imu
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16

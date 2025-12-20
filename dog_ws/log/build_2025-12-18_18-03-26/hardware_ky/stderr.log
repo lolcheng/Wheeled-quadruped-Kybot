@@ -1,0 +1,381 @@
+In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:4[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:12[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+   20 | #define ISMC        0x00418108U, 0x00000002U
+      | 
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+    5 | #define ISMC            0x00418108U, 0x00009252U
+      | 
+In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:12[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::wc_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+   33 |     ec_domain_state_t domain_state={0[01;35m[K}[m[K;
+      |                                      [01;35m[K^[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::redundancy_active[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::ring_write(uint8_t, uint8_t)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:359:51:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+  359 |     ringbuf_ch[chanel].RingBuf[[01;35m[Kringbuf_ch[chanel]._tail[m[K++] = data;
+      |                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kuint8_t HardwareKy::ring_read(uint8_t)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:379:56:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+  379 |     ch = ringbuf_ch[chanel].RingBuf[[01;35m[Kringbuf_ch[chanel]._head[m[K++];
+      |                                     [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:4[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kint HardwareKy::configureLowLatencyMode(const string&)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:439:52:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kconst string[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  439 |     RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), [01;35m[K"Low latency mode enabled for port: %d"[m[K , port);
+      |                                                    [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:439:89:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  439 |     RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), "Low latency mode enabled for port: [01;36m[K%d[m[K" , port);
+      |                                                                                        [01;36m[K~^[m[K
+      |                                                                                         [01;36m[K|[m[K
+      |                                                                                         [01;36m[Kint[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:4[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kint HardwareKy::InitIMU()[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:535:56:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  535 |         RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), [01;35m[K"configureLowLatencyMode Failed,%s"[m[K, imu_port);
+      |                                                        [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:535:89:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  535 |         RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), "configureLowLatencyMode Failed,[01;36m[K%s[m[K", imu_port);
+      |                                                                                        [01;36m[K~^[m[K
+      |                                                                                         [01;36m[K|[m[K
+      |                                                                                         [01;36m[Kchar*[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::data_extraction()[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:564:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kattitude[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  564 |     float [01;35m[Kattitude[m[K[3];
+      |           [01;35m[K^~~~~~~~[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:565:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kimu_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  565 |     float [01;35m[Kimu_data[m[K[7];
+      |           [01;35m[K^~~~~~~~[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::imu_rx(unsigned char)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:664:22:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+  664 |         if (++[01;35m[K_parse.count[m[K == _parse.length)
+      |               [01;35m[K~~~~~~~^~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/ext/alloc_traits.h:34[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_uninitialized.h:64[m[K,
+                 from [01m[K/usr/include/c++/11/memory:66[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+/usr/include/c++/11/bits/alloc_traits.h: In instantiation of ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::StateInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::StateInterface>][m[K’:
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::StateInterface; _Alloc = std::allocator<hardware_interface::StateInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::StateInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:264:38:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kconstruct_at(hardware_interface::StateInterface*&, const std::__cxx11::basic_string<char>&, const char [9], int*)[m[K’
+  518 |           [01;31m[Kstd::construct_at(__p, std::forward<_Args>(__args)...)[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/stl_iterator.h:85[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_algobase.h:67[m[K,
+                 from [01m[K/usr/include/c++/11/memory:63[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...)[m[K’
+   94 |     [01;36m[Kconstruct_at[m[K(_Tp* __location, _Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/include/c++/11/bits/stl_construct.h: In substitution of ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...) [with _Tp = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}][m[K’:
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:21:[m[K   required from ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::StateInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::StateInterface>][m[K’
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::StateInterface; _Alloc = std::allocator<hardware_interface::StateInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::StateInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:264:38:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/stl_construct.h:96:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Khardware_interface::StateInterface::StateInterface(const std::__cxx11::basic_string<char>&, const char [9], int*)[m[K’
+   96 |     -> decltype([01;31m[K::new((void*)0) _Tp(std::declval<_Args>()...)[m[K)
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:22[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:30:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const string&, const string&, double*)[m[K’
+   30 |   [01;36m[KReadOnlyHandle[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:32:14:[m[K [01;36m[Knote: [m[K  no known conversion for argument 3 from ‘[01m[Kint*[m[K’ to ‘[01m[Kdouble*[m[K’
+   32 |     [01;36m[Kdouble * value_ptr = nullptr[m[K)
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:37:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const string&)[m[K’
+   37 |   explicit [01;36m[KReadOnlyHandle[m[K(const std::string & interface_name)
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:42:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const char*)[m[K’
+   42 |   explicit [01;36m[KReadOnlyHandle[m[K(const char * interface_name)
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:47:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const hardware_interface::ReadOnlyHandle&)[m[K’
+   47 |   [01;36m[KReadOnlyHandle[m[K(const ReadOnlyHandle & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:49:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(hardware_interface::ReadOnlyHandle&&)[m[K’
+   49 |   [01;36m[KReadOnlyHandle[m[K(ReadOnlyHandle && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:121:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::StateInterface::StateInterface(hardware_interface::StateInterface&&)[m[K’
+  121 |   [01;36m[KStateInterface[m[K(StateInterface && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:121:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:119:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::StateInterface::StateInterface(const hardware_interface::StateInterface&)[m[K’
+  119 |   [01;36m[KStateInterface[m[K(const StateInterface & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:119:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+In file included from [01m[K/usr/include/c++/11/ext/alloc_traits.h:34[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_uninitialized.h:64[m[K,
+                 from [01m[K/usr/include/c++/11/memory:66[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+/usr/include/c++/11/bits/alloc_traits.h: In instantiation of ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::StateInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::StateInterface>][m[K’:
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::StateInterface; _Alloc = std::allocator<hardware_interface::StateInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::StateInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:276:38:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kconstruct_at(hardware_interface::StateInterface*&, const std::__cxx11::basic_string<char>&, const char [7], int*)[m[K’
+  518 |           [01;31m[Kstd::construct_at(__p, std::forward<_Args>(__args)...)[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/stl_iterator.h:85[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_algobase.h:67[m[K,
+                 from [01m[K/usr/include/c++/11/memory:63[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...)[m[K’
+   94 |     [01;36m[Kconstruct_at[m[K(_Tp* __location, _Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/include/c++/11/bits/stl_construct.h: In substitution of ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...) [with _Tp = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}][m[K’:
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:21:[m[K   required from ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::StateInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::StateInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::StateInterface>][m[K’
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::StateInterface; _Alloc = std::allocator<hardware_interface::StateInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::StateInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:276:38:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/stl_construct.h:96:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Khardware_interface::StateInterface::StateInterface(const std::__cxx11::basic_string<char>&, const char [7], int*)[m[K’
+   96 |     -> decltype([01;31m[K::new((void*)0) _Tp(std::declval<_Args>()...)[m[K)
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:22[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:30:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const string&, const string&, double*)[m[K’
+   30 |   [01;36m[KReadOnlyHandle[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:32:14:[m[K [01;36m[Knote: [m[K  no known conversion for argument 3 from ‘[01m[Kint*[m[K’ to ‘[01m[Kdouble*[m[K’
+   32 |     [01;36m[Kdouble * value_ptr = nullptr[m[K)
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:37:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const string&)[m[K’
+   37 |   explicit [01;36m[KReadOnlyHandle[m[K(const std::string & interface_name)
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:42:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const char*)[m[K’
+   42 |   explicit [01;36m[KReadOnlyHandle[m[K(const char * interface_name)
+      |            [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:47:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(const hardware_interface::ReadOnlyHandle&)[m[K’
+   47 |   [01;36m[KReadOnlyHandle[m[K(const ReadOnlyHandle & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:49:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadOnlyHandle::ReadOnlyHandle(hardware_interface::ReadOnlyHandle&&)[m[K’
+   49 |   [01;36m[KReadOnlyHandle[m[K(ReadOnlyHandle && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  inherited here
+  123 |   using ReadOnlyHandle::[01;36m[KReadOnlyHandle[m[K;
+      |                         [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:123:25:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:121:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::StateInterface::StateInterface(hardware_interface::StateInterface&&)[m[K’
+  121 |   [01;36m[KStateInterface[m[K(StateInterface && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:121:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:119:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::StateInterface::StateInterface(const hardware_interface::StateInterface&)[m[K’
+  119 |   [01;36m[KStateInterface[m[K(const StateInterface & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:119:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+In file included from [01m[K/usr/include/c++/11/ext/alloc_traits.h:34[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_uninitialized.h:64[m[K,
+                 from [01m[K/usr/include/c++/11/memory:66[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+/usr/include/c++/11/bits/alloc_traits.h: In instantiation of ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::CommandInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::CommandInterface>][m[K’:
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::CommandInterface; _Alloc = std::allocator<hardware_interface::CommandInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::CommandInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:319:40:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kconstruct_at(hardware_interface::CommandInterface*&, const std::__cxx11::basic_string<char>&, const char [9], int*)[m[K’
+  518 |           [01;31m[Kstd::construct_at(__p, std::forward<_Args>(__args)...)[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/stl_iterator.h:85[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_algobase.h:67[m[K,
+                 from [01m[K/usr/include/c++/11/memory:63[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...)[m[K’
+   94 |     [01;36m[Kconstruct_at[m[K(_Tp* __location, _Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/include/c++/11/bits/stl_construct.h: In substitution of ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...) [with _Tp = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}][m[K’:
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:21:[m[K   required from ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::CommandInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::CommandInterface>][m[K’
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[9], int*}; _Tp = hardware_interface::CommandInterface; _Alloc = std::allocator<hardware_interface::CommandInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::CommandInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:319:40:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/stl_construct.h:96:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Khardware_interface::CommandInterface::CommandInterface(const std::__cxx11::basic_string<char>&, const char [9], int*)[m[K’
+   96 |     -> decltype([01;31m[K::new((void*)0) _Tp(std::declval<_Args>()...)[m[K)
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:22[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:88:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const string&, const string&, double*)[m[K’
+   88 |   [01;36m[KReadWriteHandle[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:90:14:[m[K [01;36m[Knote: [m[K  no known conversion for argument 3 from ‘[01m[Kint*[m[K’ to ‘[01m[Kdouble*[m[K’
+   90 |     [01;36m[Kdouble * value_ptr = nullptr[m[K)
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:95:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const string&)[m[K’
+   95 |   explicit [01;36m[KReadWriteHandle[m[K(const std::string & interface_name) : ReadOnlyHandle(interface_name) {}
+      |            [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:97:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const char*)[m[K’
+   97 |   explicit [01;36m[KReadWriteHandle[m[K(const char * interface_name) : ReadOnlyHandle(interface_name) {}
+      |            [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:99:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const hardware_interface::ReadWriteHandle&)[m[K’
+   99 |   [01;36m[KReadWriteHandle[m[K(const ReadWriteHandle & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:101:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(hardware_interface::ReadWriteHandle&&)[m[K’
+  101 |   [01;36m[KReadWriteHandle[m[K(ReadWriteHandle && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:137:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::CommandInterface::CommandInterface(hardware_interface::CommandInterface&&)[m[K’
+  137 |   [01;36m[KCommandInterface[m[K(CommandInterface && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:137:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+In file included from [01m[K/usr/include/c++/11/ext/alloc_traits.h:34[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_uninitialized.h:64[m[K,
+                 from [01m[K/usr/include/c++/11/memory:66[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+/usr/include/c++/11/bits/alloc_traits.h: In instantiation of ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::CommandInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::CommandInterface>][m[K’:
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::CommandInterface; _Alloc = std::allocator<hardware_interface::CommandInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::CommandInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:331:40:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:28:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Kconstruct_at(hardware_interface::CommandInterface*&, const std::__cxx11::basic_string<char>&, const char [7], int*)[m[K’
+  518 |           [01;31m[Kstd::construct_at(__p, std::forward<_Args>(__args)...)[m[K;
+      |           [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/c++/11/bits/stl_iterator.h:85[m[K,
+                 from [01m[K/usr/include/c++/11/bits/stl_algobase.h:67[m[K,
+                 from [01m[K/usr/include/c++/11/memory:63[m[K,
+                 from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:18[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...)[m[K’
+   94 |     [01;36m[Kconstruct_at[m[K(_Tp* __location, _Args&&... __args)
+      |     [01;36m[K^~~~~~~~~~~~[m[K
+[01m[K/usr/include/c++/11/bits/stl_construct.h:94:5:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+/usr/include/c++/11/bits/stl_construct.h: In substitution of ‘[01m[Ktemplate<class _Tp, class ... _Args> constexpr decltype (::new(void*(0)) _Tp) std::construct_at(_Tp*, _Args&& ...) [with _Tp = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}][m[K’:
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:518:21:[m[K   required from ‘[01m[Kstatic constexpr void std::allocator_traits<std::allocator<_Up> >::construct(std::allocator_traits<std::allocator<_Up> >::allocator_type&, _Up*, _Args&& ...) [with _Up = hardware_interface::CommandInterface; _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::CommandInterface; std::allocator_traits<std::allocator<_Up> >::allocator_type = std::allocator<hardware_interface::CommandInterface>][m[K’
+[01m[K/usr/include/c++/11/bits/vector.tcc:115:30:[m[K   required from ‘[01m[Kstd::vector<_Tp, _Alloc>::reference std::vector<_Tp, _Alloc>::emplace_back(_Args&& ...) [with _Args = {const std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&, const char (&)[7], int*}; _Tp = hardware_interface::CommandInterface; _Alloc = std::allocator<hardware_interface::CommandInterface>; std::vector<_Tp, _Alloc>::reference = hardware_interface::CommandInterface&][m[K’
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:331:40:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/stl_construct.h:96:17:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Khardware_interface::CommandInterface::CommandInterface(const std::__cxx11::basic_string<char>&, const char [7], int*)[m[K’
+   96 |     -> decltype([01;31m[K::new((void*)0) _Tp(std::declval<_Args>()...)[m[K)
+      |                 [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/hardware_interface/system_interface.hpp:22[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:3[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:88:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const string&, const string&, double*)[m[K’
+   88 |   [01;36m[KReadWriteHandle[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:90:14:[m[K [01;36m[Knote: [m[K  no known conversion for argument 3 from ‘[01m[Kint*[m[K’ to ‘[01m[Kdouble*[m[K’
+   90 |     [01;36m[Kdouble * value_ptr = nullptr[m[K)
+      |     [01;36m[K~~~~~~~~~^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:95:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const string&)[m[K’
+   95 |   explicit [01;36m[KReadWriteHandle[m[K(const std::string & interface_name) : ReadOnlyHandle(interface_name) {}
+      |            [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:97:12:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const char*)[m[K’
+   97 |   explicit [01;36m[KReadWriteHandle[m[K(const char * interface_name) : ReadOnlyHandle(interface_name) {}
+      |            [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:99:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(const hardware_interface::ReadWriteHandle&)[m[K’
+   99 |   [01;36m[KReadWriteHandle[m[K(const ReadWriteHandle & other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:101:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::ReadWriteHandle::ReadWriteHandle(hardware_interface::ReadWriteHandle&&)[m[K’
+  101 |   [01;36m[KReadWriteHandle[m[K(ReadWriteHandle && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  inherited here
+  139 |   using ReadWriteHandle::[01;36m[KReadWriteHandle[m[K;
+      |                          [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:139:26:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:137:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Khardware_interface::CommandInterface::CommandInterface(hardware_interface::CommandInterface&&)[m[K’
+  137 |   [01;36m[KCommandInterface[m[K(CommandInterface && other) = default;
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/hardware_interface/handle.hpp:137:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 3 provided
+gmake[2]: *** [CMakeFiles/hardware_ky.dir/build.make:79: CMakeFiles/hardware_ky.dir/src/HardwareKy.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/hardware_ky.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

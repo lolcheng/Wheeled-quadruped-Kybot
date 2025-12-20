@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<library path="wheel_quadruped_hw">
+  <class
+    name="wheel_quadruped_hw/WheelQuadrupedSystem"
+    type="wheel_quadruped_hw::WheelQuadrupedSystem"
+    base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Wheel quadruped hardware interface.
+    </description>
+  </class>
+</library>

@@ -1,0 +1,3 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/main.cpp.o[0m
+[ 50%] [32m[1mLinking CXX executable forsense_imu[0m
+[100%] Built target forsense_imu

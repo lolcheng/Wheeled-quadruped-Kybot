@@ -1,0 +1,98 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kybot/cjj/dog_ws/build/gz_quadruped_playground
+-- Install configuration: ""
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//worlds
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//worlds/default.sdf
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//worlds/warehouse.sdf
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//worlds/baylands.sdf
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/gazebo.launch.py
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/slam
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/slam/cartographer.launch.py
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/slam/fast_lio.launch.py
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/ocs2.launch.py
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//launch/unitree_guide.launch.py
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/fast_lio
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/fast_lio/fastlio.yaml
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/fast_lio/fastlio.rviz
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/rviz.rviz
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/cartographer
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/cartographer/cartographer.lua
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/cartographer/cartographer.rviz
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//config/ocs2.rviz
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/model.sdf
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails/3.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails/1.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails/2.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails/4.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/thumbnails/5.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/model.config
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/model.xacro
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/meshes
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/meshes/lidar_3d_v1.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/meshes/lidar_3d_v1.dae
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/materials
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/materials/textures
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/Lidar3DV1/materials/textures/lidar_3d_v1.jpg
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/model.sdf
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/thumbnails
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/thumbnails/1.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/thumbnails/2.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/thumbnails/4.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/thumbnails/3.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/model.config
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/model.xacro
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/meshes
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/meshes/realsense.dae
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/textures
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/textures/RealSense_Metalness.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/textures/RealSense_Roughness.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/textures/RealSense_Albedo.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/textures/RealSense_Normal.png
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/scripts
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground//models/D435/materials/scripts/model.material
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/ament_index/resource_index/package_run_dependencies/gz_quadruped_playground
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/ament_index/resource_index/parent_prefix_path/gz_quadruped_playground
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/environment/ament_prefix_path.sh
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/environment/ament_prefix_path.dsv
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/environment/path.sh
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/environment/path.dsv
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/local_setup.bash
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/local_setup.sh
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/local_setup.zsh
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/local_setup.dsv
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.dsv
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/ament_index/resource_index/packages/gz_quadruped_playground
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/cmake/gz_quadruped_playgroundConfig.cmake
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/cmake/gz_quadruped_playgroundConfig-version.cmake
+-- Installing: /home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.xml

@@ -1,0 +1,9 @@
+<library path="hardware_ky">
+  <class name="hardware_ky/HardwareKy"
+         type="HardwareKy"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      Robot System for ky robot.
+    </description>
+  </class>
+</library>

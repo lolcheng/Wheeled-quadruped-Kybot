@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- 引用材质与子模块 -->
+  <xacro:include filename="$(find W100)/urdf/macros/material.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/macros/mesh_macro.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/macros/inertia_macro.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/legs/FL_leg.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/legs/FR_leg.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/legs/RL_leg.xacro"/>
+  <xacro:include filename="$(find W100)/urdf/legs/RR_leg.xacro"/>
+
+  <!-- base_link 主体 -->
+  <link name="base_link">
+    <xacro:inertia_box mass="4.0" sizex="0.40" sizey="0.25" sizez="0.12"/>
+
+    <visual>
+      <geometry>
+        <mesh filename="package://W100/meshes/base_link.STL" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="body_gray"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <box size="0.40 0.25 0.12"/>
+      </geometry>
+    </collision>
+  </link>
+
+  <!-- 挂载四只腿（不定义关节！只传 parent 和安装位置） -->
+
+  <xacro:FL_leg prefix="FL" parent="base_link" xyz="0.15 0.12 -0.05" rpy="0 0 0"/>
+
+  <xacro:FR_leg prefix="FR" parent="base_link" xyz="0.15 -0.12 -0.05" rpy="0 0 0"/>
+
+  <xacro:RL_leg prefix="RL" parent="base_link" xyz="-0.15 0.12 -0.05" rpy="0 0 0"/>
+
+  <xacro:RR_leg prefix="RR" parent="base_link" xyz="-0.15 -0.12 -0.05" rpy="0 0 0"/>
+
+</robot>

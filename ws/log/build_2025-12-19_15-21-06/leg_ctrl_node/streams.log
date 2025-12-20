@@ -1,0 +1,78 @@
+[0.012s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node
+[0.050s] -- The C compiler identification is GNU 11.4.0
+[0.114s] -- The CXX compiler identification is GNU 11.4.0
+[0.124s] -- Detecting C compiler ABI info
+[0.175s] -- Detecting C compiler ABI info - done
+[0.196s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.197s] -- Detecting C compile features
+[0.197s] -- Detecting C compile features - done
+[0.210s] -- Detecting CXX compiler ABI info
+[0.274s] -- Detecting CXX compiler ABI info - done
+[0.295s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.296s] -- Detecting CXX compile features
+[0.297s] -- Detecting CXX compile features - done
+[0.304s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.432s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.535s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.583s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.589s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.597s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.610s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.628s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.671s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.673s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.753s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[0.780s] -- Found FastRTPS: /opt/ros/humble/include
+[0.826s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.834s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.889s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.890s] -- Found Threads: TRUE
+[0.943s] -- Found ecat_common: 0.0.0 (/home/kybot/zhangy/my_wquad/ws/install/ecat_common/share/ecat_common/cmake)
+[0.946s] -- Found ament_lint_auto: 0.12.12 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.083s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.083s] -- Configured cppcheck include dirs: /home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/include/actuator/ismc_ecat;/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/include/leg_ctrl_node;/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/include/lwlog
+[1.083s] -- Configured cppcheck exclude dirs and/or files: 
+[1.085s] -- Added test 'lint_cmake' to check CMake code style
+[1.087s] -- Added test 'uncrustify' to check C / C++ code style
+[1.087s] -- Configured uncrustify additional arguments: 
+[1.087s] -- Added test 'xmllint' to check XML markup files
+[1.089s] -- Configuring done (1.1s)
+[1.101s] -- Generating done (0.0s)
+[1.103s] -- Build files have been written to: /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node
+[1.115s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node
+[1.116s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node -- -j16 -l16
+[1.150s] [ 60%] [32mBuilding C object CMakeFiles/leg_ctrl_node.dir/src/actuator/ismc_ecat/ecat_cstruct.c.o[0m
+[1.150s] [ 80%] [32mBuilding C object CMakeFiles/leg_ctrl_node.dir/src/actuator/ismc_ecat/ismc_ecat.c.o[0m
+[1.150s] [ 80%] [32mBuilding CXX object CMakeFiles/leg_ctrl_node.dir/src/main.cpp.o[0m
+[1.150s] [ 80%] [32mBuilding CXX object CMakeFiles/leg_ctrl_node.dir/src/leg_ctrl_node/leg_ctrl_node.cpp.o[0m
+[1.218s] [01m[K/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/src/actuator/ismc_ecat/ismc_ecat.c:[m[K In function ‘[01m[Kwquad_squatdown[m[K’:
+[1.218s] [01m[K/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/src/actuator/ismc_ecat/ismc_ecat.c:696:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kroute[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.218s]   696 | void wquad_squatdown(ecat_mng_t *ecat, [01;35m[Kint32_t route[m[K, bool comb) {
+[1.218s]       |                                        [01;35m[K~~~~~~~~^~~~~[m[K
+[3.453s] [01m[K/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/src/leg_ctrl_node/leg_ctrl_node.cpp:[m[K In member function ‘[01m[Kvoid LegCtrlNode::cmd_update_loop()[m[K’:
+[3.453s] [01m[K/home/kybot/zhangy/my_wquad/ws/src/hardwares/leg_ctrl_node/src/leg_ctrl_node/leg_ctrl_node.cpp:194:20:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kcmd_pos[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[3.453s]   194 |             double [01;35m[Kcmd_pos[m[K,cmd_vel,cmd_tau;
+[3.454s]       |                    [01;35m[K^~~~~~~[m[K
+[4.045s] [100%] [32m[1mLinking CXX executable leg_ctrl_node[0m
+[4.131s] [100%] Built target leg_ctrl_node
+[4.135s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node -- -j16 -l16
+[4.137s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node
+[4.140s] -- Install configuration: ""
+[4.140s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/leg_ctrl_node/leg_ctrl_node
+[4.140s] -- Set non-toolchain portion of runtime path of "/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/lib/leg_ctrl_node/leg_ctrl_node" to ""
+[4.140s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/ament_index/resource_index/package_run_dependencies/leg_ctrl_node
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/ament_index/resource_index/parent_prefix_path/leg_ctrl_node
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/environment/ament_prefix_path.sh
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/environment/ament_prefix_path.dsv
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/environment/path.sh
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/environment/path.dsv
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/local_setup.bash
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/local_setup.sh
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/local_setup.zsh
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/local_setup.dsv
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.dsv
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/ament_index/resource_index/packages/leg_ctrl_node
+[4.141s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/cmake/leg_ctrl_nodeConfig.cmake
+[4.142s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/cmake/leg_ctrl_nodeConfig-version.cmake
+[4.142s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node/share/leg_ctrl_node/package.xml
+[4.143s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/imu_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/leg_ctrl_node

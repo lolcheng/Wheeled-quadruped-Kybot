@@ -1,0 +1,17 @@
+In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:4[m[K,
+                 from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+   20 | #define ISMC        0x00418108U, 0x00000002U
+      | 
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+    5 | #define ISMC            0x00418108U, 0x00009252U
+      | 
+In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::wc_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+   33 |     ec_domain_state_t domain_state={0[01;35m[K}[m[K;
+      |                                      [01;35m[K^[m[K
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::redundancy_active[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:[m[K In member function ‘[01m[Kvoid Leg::do_rt_task(LegInfo*)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:97:30:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kleg_info[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   97 | void Leg::do_rt_task([01;35m[KLegInfo*leg_info[m[K)
+      |                      [01;35m[K~~~~~~~~^~~~~~~~[m[K

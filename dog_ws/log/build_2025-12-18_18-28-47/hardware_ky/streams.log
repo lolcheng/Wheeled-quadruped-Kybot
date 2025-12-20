@@ -1,0 +1,59 @@
+[0.020s] Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[0.093s] [ 14%] [32mBuilding CXX object CMakeFiles/hardware_ky.dir/src/Leg.cpp.o[0m
+[0.130s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:4[m[K,
+[0.130s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[0.130s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+[0.130s]    20 | #define ISMC        0x00418108U, 0x00000002U
+[0.130s]       | 
+[0.130s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[0.130s]     5 | #define ISMC            0x00418108U, 0x00009252U
+[0.130s]       | 
+[0.379s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[0.379s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::wc_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[0.379s]    33 |     ec_domain_state_t domain_state={0[01;35m[K}[m[K;
+[0.379s]       |                                      [01;35m[K^[m[K
+[0.379s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::redundancy_active[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[2.307s] [ 28%] [32m[1mLinking CXX shared library libhardware_ky.so[0m
+[2.470s] [100%] Built target hardware_ky
+[2.474s] Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[2.475s] Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky
+[2.478s] -- Install configuration: ""
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/HardwareKy.xml
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/serial.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/v8stdint.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/win.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/unix.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/Leg.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/EthercatStruct.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SerialParse.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/HardwareKy.h
+[2.478s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SpinLock.h
+[2.478s] -- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so
+[2.479s] -- Set non-toolchain portion of runtime path of "/home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so" to ""
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.sh
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.dsv
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch/visualize.launch.py
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/package_run_dependencies/hardware_ky
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/parent_prefix_path/hardware_ky
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.sh
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.dsv
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.sh
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.dsv
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.bash
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.sh
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.zsh
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.dsv
+[2.480s] -- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.dsv
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/packages/hardware_ky
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/hardware_ky
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport.cmake
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport-noconfig.cmake
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/ament_cmake_export_targets-extras.cmake
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig.cmake
+[2.480s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig-version.cmake
+[2.481s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.xml
+[2.481s] Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky

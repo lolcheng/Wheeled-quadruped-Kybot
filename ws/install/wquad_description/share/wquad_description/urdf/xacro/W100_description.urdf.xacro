@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<robot name="W100_description" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find W100_description)/xacro/macros/material.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/macros/mesh_macro.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/macros/inertia_macro.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/macros/leg_macro.xacro"/>
+
+  <xacro:include filename="$(find W100_description)/xacro/base_link.xacro"/>
+
+  <xacro:include filename="$(find W100_description)/xacro/legs/FL_leg.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/legs/FR_leg.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/legs/RL_leg.xacro"/>
+  <xacro:include filename="$(find W100_description)/xacro/legs/RR_leg.xacro"/>
+
+</robot>

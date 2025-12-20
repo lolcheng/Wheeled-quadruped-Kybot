@@ -1,0 +1,4 @@
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description

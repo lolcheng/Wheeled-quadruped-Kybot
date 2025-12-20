@@ -1,0 +1,9 @@
+[ 11%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/RlQuadrupedController.cpp.o[0m
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::CallbackReturn rl_quadruped_controller::RlQuadrupedController::on_activate(const rclcpp_lifecycle::State&)[m[K’:
+[01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:255:38:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct rl_quadruped_controller::FSMStateList[m[K’ has no member named ‘[01m[KRL[m[K’; did you mean ‘[01m[Krl[m[K’?
+  255 |         current_state_ = state_list_.[01;31m[KRL[m[K;
+      |                                      [01;31m[K^~[m[K
+      |                                      [32m[Krl[m[K
+gmake[2]: *** [CMakeFiles/rl_quadruped_controller.dir/build.make:79: CMakeFiles/rl_quadruped_controller.dir/src/RlQuadrupedController.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:153: CMakeFiles/rl_quadruped_controller.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

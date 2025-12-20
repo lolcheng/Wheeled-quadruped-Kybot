@@ -1,0 +1,73 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+-- Install configuration: ""
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_thigh_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_calf_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_thigh_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_hip_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_calf_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_thigh_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_hip_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_hip_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_foot_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_calf_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_hip_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/base_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_foot_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_foot_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_thigh_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_calf_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_foot_link.STL
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/gazebo.launch
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/display.launch
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config/robot_control.yaml
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/W100_description.urdf.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FL_leg.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RR_leg .xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RL_leg.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FR_leg.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/base_link.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/material.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/mesh_macro.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/leg_macro.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/inertia_macro.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_ros2_control.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_sw.urdf
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad.urdf.xacro
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/package_run_dependencies/wquad_description
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/parent_prefix_path/wquad_description
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.sh
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.dsv
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.sh
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.dsv
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.bash
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.sh
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.zsh
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.dsv
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.dsv
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/packages/wquad_description
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig.cmake
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig-version.cmake
+-- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.xml

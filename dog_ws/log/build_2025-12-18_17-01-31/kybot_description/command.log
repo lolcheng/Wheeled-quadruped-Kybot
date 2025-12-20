@@ -1,0 +1,4 @@
+Invoking command in '/home/kybot/cjj/dog_ws/build/kybot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/kybot_description -- -j16 -l16
+Invoked command in '/home/kybot/cjj/dog_ws/build/kybot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/kybot_description -- -j16 -l16
+Invoking command in '/home/kybot/cjj/dog_ws/build/kybot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/kybot_description
+Invoked command in '/home/kybot/cjj/dog_ws/build/kybot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/kybot_description

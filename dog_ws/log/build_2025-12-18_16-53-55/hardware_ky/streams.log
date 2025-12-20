@@ -1,0 +1,170 @@
+[0.012s] Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[0.046s] [ 14%] [32mBuilding CXX object CMakeFiles/hardware_ky.dir/src/HardwareKy.cpp.o[0m
+[0.046s] [ 28%] [32mBuilding C object CMakeFiles/hardware_ky.dir/src/EthercatConfig.c.o[0m
+[0.046s] [ 42%] [32mBuilding CXX object CMakeFiles/hardware_ky.dir/src/Leg.cpp.o[0m
+[0.072s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/EthercatConfig.c:1[m[K:
+[0.072s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+[0.072s]    20 | #define ISMC        0x00418108U, 0x00000002U
+[0.072s]       | 
+[0.073s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[0.073s]     5 | #define ISMC            0x00418108U, 0x00009252U
+[0.073s]       | 
+[0.127s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:4[m[K,
+[0.127s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[0.127s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+[0.127s]    20 | #define ISMC        0x00418108U, 0x00000002U
+[0.127s]       | 
+[0.127s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[0.127s]     5 | #define ISMC            0x00418108U, 0x00009252U
+[0.127s]       | 
+[0.255s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:4[m[K,
+[0.255s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:12[m[K,
+[0.255s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[0.255s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:20:[m[K [01;35m[Kwarning: [m[K"ISMC" redefined
+[0.256s]    20 | #define ISMC        0x00418108U, 0x00000002U
+[0.256s]       | 
+[0.256s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/EthercatStruct.h:5:[m[K [01;36m[Knote: [m[Kthis is the location of the previous definition
+[0.256s]     5 | #define ISMC            0x00418108U, 0x00009252U
+[0.256s]       | 
+[0.386s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:1[m[K:
+[0.386s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::wc_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[0.387s]    33 |     ec_domain_state_t domain_state={0[01;35m[K}[m[K;
+[0.387s]       |                                      [01;35m[K^[m[K
+[0.387s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::redundancy_active[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[2.070s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.070s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.071s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.071s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.071s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:3[m[K:
+[2.071s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:[m[K In member function ‘[01m[Kvoid Leg::do_rt_task(LegInfo*)[m[K’:
+[2.071s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:128:60:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%f[m[K’ expects argument of type ‘[01m[Kdouble[m[K’, but argument 5 has type ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[2.071s]   128 |             RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), [01;35m[K"status_word_:%f"[m[K, [32m[Kleg_info->data_info_[i].status_word_[m[K);
+[2.071s]       |                                                            [01;35m[K^~~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.071s]       |                                                                                                       [32m[K|[m[K
+[2.071s]       |                                                                                                       [32m[Kint[m[K
+[2.071s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/Leg.cpp:128:75:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[2.071s]   128 |             RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), "status_word_:[01;36m[K%f[m[K", leg_info->data_info_[i].status_word_);
+[2.072s]       |                                                                          [01;36m[K~^[m[K
+[2.072s]       |                                                                           [01;36m[K|[m[K
+[2.072s]       |                                                                           [01;36m[Kdouble[m[K
+[2.072s]       |                                                                          [32m[K%d[m[K
+[2.190s] In file included from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:12[m[K,
+[2.190s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[2.190s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::wc_state[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[2.190s]    33 |     ec_domain_state_t domain_state={0[01;35m[K}[m[K;
+[2.190s]       |                                      [01;35m[K^[m[K
+[2.190s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/Leg.h:33:38:[m[K [01;35m[Kwarning: [m[Kmissing initializer for member ‘[01m[Kec_domain_state_t::redundancy_active[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wmissing-field-initializers-Wmissing-field-initializers]8;;[m[K]
+[2.373s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::ring_write(uint8_t, uint8_t)[m[K’:
+[2.374s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:359:51:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+[2.374s]   359 |     ringbuf_ch[chanel].RingBuf[[01;35m[Kringbuf_ch[chanel]._tail[m[K++] = data;
+[2.374s]       |                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[2.374s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kuint8_t HardwareKy::ring_read(uint8_t)[m[K’:
+[2.374s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:379:56:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+[2.374s]   379 |     ch = ringbuf_ch[chanel].RingBuf[[01;35m[Kringbuf_ch[chanel]._head[m[K++];
+[2.374s]       |                                     [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~~[m[K
+[2.375s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.375s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.375s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.376s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.376s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:4[m[K,
+[2.376s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[2.376s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kint HardwareKy::configureLowLatencyMode(const string&)[m[K’:
+[2.376s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:439:52:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kconst string[m[K’ {aka ‘[01m[Kconst std::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[2.376s]   439 |     RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), [01;35m[K"Low latency mode enabled for port: %d"[m[K , port);
+[2.376s]       |                                                    [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.376s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:439:89:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[2.376s]   439 |     RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), "Low latency mode enabled for port: [01;36m[K%d[m[K" , port);
+[2.377s]       |                                                                                        [01;36m[K~^[m[K
+[2.377s]       |                                                                                         [01;36m[K|[m[K
+[2.377s]       |                                                                                         [01;36m[Kint[m[K
+[2.378s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.378s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.378s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.378s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.378s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.379s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.379s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/include/HardwareKy.h:4[m[K,
+[2.380s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:2[m[K:
+[2.380s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kint HardwareKy::InitIMU()[m[K’:
+[2.380s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:535:56:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%s[m[K’ expects argument of type ‘[01m[Kchar*[m[K’, but argument 5 has type ‘[01m[Kstd::string[m[K’ {aka ‘[01m[Kstd::__cxx11::basic_string<char>[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[2.380s]   535 |         RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), [01;35m[K"configureLowLatencyMode Failed,%s"[m[K, imu_port);
+[2.380s]       |                                                        [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[2.380s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:535:89:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[2.380s]   535 |         RCLCPP_INFO(rclcpp::get_logger("hardware_ky"), "configureLowLatencyMode Failed,[01;36m[K%s[m[K", imu_port);
+[2.380s]       |                                                                                        [01;36m[K~^[m[K
+[2.380s]       |                                                                                         [01;36m[K|[m[K
+[2.380s]       |                                                                                         [01;36m[Kchar*[m[K
+[2.381s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::data_extraction()[m[K’:
+[2.381s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:564:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kattitude[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.381s]   564 |     float [01;35m[Kattitude[m[K[3];
+[2.381s]       |           [01;35m[K^~~~~~~~[m[K
+[2.381s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:565:11:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kimu_data[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.381s]   565 |     float [01;35m[Kimu_data[m[K[7];
+[2.381s]       |           [01;35m[K^~~~~~~~[m[K
+[2.381s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:[m[K In member function ‘[01m[Kvoid HardwareKy::imu_rx(unsigned char)[m[K’:
+[2.381s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky/src/HardwareKy.cpp:664:22:[m[K [01;35m[Kwarning: [m[K‘[01m[K++[m[K’ expression of ‘[01m[Kvolatile[m[K’-qualified type is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvolatile-Wvolatile]8;;[m[K]
+[2.381s]   664 |         if (++[01;35m[K_parse.count[m[K == _parse.length)
+[2.381s]       |               [01;35m[K~~~~~~~^~~~~[m[K
+[4.110s] [ 57%] [32m[1mLinking CXX shared library libhardware_ky.so[0m
+[4.327s] [100%] Built target hardware_ky
+[4.332s] Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[4.334s] Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky
+[4.337s] -- Install configuration: ""
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/HardwareKy.xml
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/serial.h
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/v8stdint.h
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/win.h
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/unix.h
+[4.337s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/Leg.h
+[4.338s] -- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/EthercatStruct.h
+[4.338s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SerialParse.h
+[4.338s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/HardwareKy.h
+[4.338s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SpinLock.h
+[4.338s] -- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so
+[4.338s] -- Set non-toolchain portion of runtime path of "/home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so" to ""
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.sh
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.dsv
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch/visualize.launch.py
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/package_run_dependencies/hardware_ky
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/parent_prefix_path/hardware_ky
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.sh
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.dsv
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.sh
+[4.339s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.dsv
+[4.340s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.bash
+[4.340s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.sh
+[4.340s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.zsh
+[4.340s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.dsv
+[4.341s] -- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.dsv
+[4.341s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/packages/hardware_ky
+[4.341s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/hardware_ky
+[4.341s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport.cmake
+[4.341s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport-noconfig.cmake
+[4.342s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/ament_cmake_export_targets-extras.cmake
+[4.342s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig.cmake
+[4.342s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig-version.cmake
+[4.342s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.xml
+[4.342s] Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky

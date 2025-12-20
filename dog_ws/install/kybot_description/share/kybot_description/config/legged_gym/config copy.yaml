@@ -1,0 +1,43 @@
+model_name: "policy.pt"
+framework: "isaacgym"
+rows: 4
+cols: 4
+decimation: 4
+num_observations: 60
+observations: [ "lin_vel", "ang_vel", "gravity_vec",  "commands", "dof_pos", "dof_vel", "actions" ]
+
+# 动作剪辑
+clip_obs: 100.0
+clip_actions_lower: [ -100, -100, -100, -100,
+                      -100, -100, -100, -100,
+                      -100, -100, -100, -100,
+                      -100, -100, -100, -100]
+clip_actions_upper: [ 100, 100, 100, 100,
+                      100, 100, 100, 100,
+                      100, 100, 100, 100,
+                      100, 100, 100, 100]
+rl_kp: [ 80, 60, 40, 5,
+         80, 60, 40, 5,
+         80, 60, 40, 5,
+         80, 60, 40, 5]
+rl_kd: [ 2, 1, 0.5, 0.1,
+         2, 1, 0.5, 0.1,
+         2, 1, 0.5, 0.1,
+         2, 1, 0.5, 0.1]
+hip_scale_reduction: 1.0
+hip_scale_reduction_indices: [ 0, 4, 8, 12 ]
+foot_scale_reduction_indices: [ 3, 7, 11, 15 ]
+num_of_dofs: 16
+action_scale: 0.25
+
+lin_vel_scale: 2.0
+ang_vel_scale: 0.25
+dof_pos_scale: 1.0
+dof_vel_scale: 0.05
+
+commands_scale: [ 2.0, 2.0, 0.25 ]
+
+torque_limits: [ 180, 180, 318, 84,
+                 180, 180, 318, 84,
+                 180, 180, 318, 84,
+                 180, 180, 318, 84]

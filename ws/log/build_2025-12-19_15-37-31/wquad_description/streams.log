@@ -1,0 +1,60 @@
+[0.029s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.069s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.071s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+[0.081s] -- Install configuration: ""
+[0.081s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes
+[0.081s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_thigh_link.STL
+[0.081s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_calf_link.STL
+[0.082s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_thigh_link.STL
+[0.082s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_hip_link.STL
+[0.082s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_calf_link.STL
+[0.082s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_thigh_link.STL
+[0.082s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_hip_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_hip_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_foot_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_calf_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_hip_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/base_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_foot_link.STL
+[0.083s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_foot_link.STL
+[0.084s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_thigh_link.STL
+[0.084s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_calf_link.STL
+[0.084s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_foot_link.STL
+[0.085s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch
+[0.085s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/gazebo.launch
+[0.085s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/display.launch
+[0.085s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config
+[0.086s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config/robot_control.yaml
+[0.086s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf
+[0.086s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro
+[0.087s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/W100_description.urdf.xacro
+[0.087s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs
+[0.087s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FL_leg.xacro
+[0.088s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RR_leg .xacro
+[0.088s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RL_leg.xacro
+[0.088s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FR_leg.xacro
+[0.089s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/base_link.xacro
+[0.089s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros
+[0.089s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/material.xacro
+[0.089s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/mesh_macro.xacro
+[0.090s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/leg_macro.xacro
+[0.090s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/inertia_macro.xacro
+[0.090s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_ros2_control.xacro
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_sw.urdf
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad.urdf.xacro
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/package_run_dependencies/wquad_description
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/parent_prefix_path/wquad_description
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.sh
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.dsv
+[0.091s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.sh
+[0.092s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.dsv
+[0.092s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.bash
+[0.092s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.sh
+[0.092s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.zsh
+[0.092s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.dsv
+[0.092s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.dsv
+[0.093s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/packages/wquad_description
+[0.093s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig.cmake
+[0.093s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig-version.cmake
+[0.093s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.xml
+[0.111s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description

@@ -1,0 +1,44 @@
+[ 14%] [32mBuilding CXX object CMakeFiles/hardware_ky.dir/src/HardwareKy.cpp.o[0m
+[ 28%] [32mBuilding C object CMakeFiles/hardware_ky.dir/src/EthercatConfig.c.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/hardware_ky.dir/src/Leg.cpp.o[0m
+[ 57%] [32m[1mLinking CXX shared library libhardware_ky.so[0m
+[100%] Built target hardware_ky
+-- Install configuration: ""
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/HardwareKy.xml
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/serial.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/v8stdint.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/win.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/serial/impl/unix.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/Leg.h
+-- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/EthercatStruct.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SerialParse.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/HardwareKy.h
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/include/hardware_ky/SpinLock.h
+-- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so
+-- Set non-toolchain portion of runtime path of "/home/kybot/cjj/dog_ws/install/hardware_ky/lib/libhardware_ky.so" to ""
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.sh
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/library_path.dsv
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky//launch/visualize.launch.py
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/package_run_dependencies/hardware_ky
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/parent_prefix_path/hardware_ky
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.sh
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.sh
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/environment/path.dsv
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.bash
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.sh
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.zsh
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/local_setup.dsv
+-- Installing: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.dsv
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/packages/hardware_ky
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/hardware_ky
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport.cmake
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/export_hardware_kyExport-noconfig.cmake
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig.cmake
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/cmake/hardware_kyConfig-version.cmake
+-- Up-to-date: /home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.xml

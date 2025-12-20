@@ -1,0 +1,31 @@
+[0.040s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface -- -j16 -l16
+[0.063s] [ 50%] [32mBuilding CXX object CMakeFiles/imu_hw_interface.dir/src/imu_sensor.cpp.o[0m
+[1.003s] [100%] [32m[1mLinking CXX shared library libimu_hw_interface.so[0m
+[1.145s] [100%] Built target imu_hw_interface
+[1.153s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface -- -j16 -l16
+[1.154s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface
+[1.157s] -- Install configuration: ""
+[1.157s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/sensor_hw_plugin.xml
+[1.157s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/libimu_hw_interface.so
+[1.158s] -- Set non-toolchain portion of runtime path of "/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/lib/libimu_hw_interface.so" to ""
+[1.158s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/include
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/include/imu_hw_interface
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/include/imu_hw_interface/imu_sensor.hpp
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/sensor_hw_plugin.xml
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/ament_index/resource_index/package_run_dependencies/imu_hw_interface
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/ament_index/resource_index/parent_prefix_path/imu_hw_interface
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/environment/ament_prefix_path.sh
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/environment/ament_prefix_path.dsv
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/environment/path.sh
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/environment/path.dsv
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/local_setup.bash
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/local_setup.sh
+[1.159s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/local_setup.zsh
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/local_setup.dsv
+[1.160s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.dsv
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/ament_index/resource_index/packages/imu_hw_interface
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/imu_hw_interface
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/cmake/imu_hw_interfaceConfig.cmake
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/cmake/imu_hw_interfaceConfig-version.cmake
+[1.160s] -- Up-to-date: /home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface/share/imu_hw_interface/package.xml
+[1.161s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface' returned '0': CMAKE_PREFIX_PATH=/home/kybot/zhangy/my_wquad/ws/install/imu_common:/home/kybot/zhangy/my_wquad/ws/install/wquad_description:/home/kybot/zhangy/my_wquad/ws/install/wheel_quadruped_hw:/home/kybot/zhangy/my_wquad/ws/install/simple_test_controller:/home/kybot/zhangy/my_wquad/ws/install/leg_ctrl_node:/home/kybot/zhangy/my_wquad/ws/install/imu_hw_interface:/home/kybot/zhangy/my_wquad/ws/install/ecat_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/imu_hw_interface

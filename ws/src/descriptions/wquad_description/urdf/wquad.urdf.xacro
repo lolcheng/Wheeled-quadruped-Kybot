@@ -1,0 +1,7 @@
+<!-- wquad.urdf.xacro -->
+<robot name="wquad" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:include filename="$(find wquad_description)/urdf/wquad_sw.urdf"/>
+  <xacro:include filename="$(find wquad_description)/urdf/wquad_ros2_control.xacro"/>
+
+</robot>

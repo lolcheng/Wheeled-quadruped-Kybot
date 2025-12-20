@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="mesh_visual" params="file color">
+    <visual>
+      <geometry>
+        <mesh filename="${file}" />
+      </geometry>
+      <material name="">
+        <color rgba="${color}" />
+      </material>
+    </visual>
+  </xacro:macro>
+
+  <xacro:macro name="mesh_collision" params="file">
+    <collision>
+      <geometry>
+        <mesh filename="${file}" />
+      </geometry>
+    </collision>
+  </xacro:macro>
+</robot>

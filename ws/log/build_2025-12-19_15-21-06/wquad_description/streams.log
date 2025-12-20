@@ -1,0 +1,79 @@
+[0.022s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/descriptions/wquad_description -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/wquad_description
+[0.100s] -- The C compiler identification is GNU 11.4.0
+[0.168s] -- The CXX compiler identification is GNU 11.4.0
+[0.178s] -- Detecting C compiler ABI info
+[0.238s] -- Detecting C compiler ABI info - done
+[0.260s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.260s] -- Detecting C compile features
+[0.261s] -- Detecting C compile features - done
+[0.274s] -- Detecting CXX compiler ABI info
+[0.366s] -- Detecting CXX compiler ABI info - done
+[0.389s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.389s] -- Detecting CXX compile features
+[0.390s] -- Detecting CXX compile features - done
+[0.401s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.550s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[0.695s] -- Configuring done (0.7s)
+[0.697s] -- Generating done (0.0s)
+[0.698s] -- Build files have been written to: /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+[0.702s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/descriptions/wquad_description -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/wquad_description
+[0.703s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.717s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/wquad_description -- -j16 -l16
+[0.722s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description
+[0.724s] -- Install configuration: ""
+[0.725s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes
+[0.725s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_thigh_link.STL
+[0.728s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_calf_link.STL
+[0.731s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_thigh_link.STL
+[0.736s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_hip_link.STL
+[0.739s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_calf_link.STL
+[0.741s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_thigh_link.STL
+[0.744s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_hip_link.STL
+[0.746s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_hip_link.STL
+[0.748s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_foot_link.STL
+[0.748s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_calf_link.STL
+[0.751s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_hip_link.STL
+[0.754s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/base_link.STL
+[0.864s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_foot_link.STL
+[0.864s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RR_foot_link.STL
+[0.865s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/RL_thigh_link.STL
+[0.870s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FR_calf_link.STL
+[0.871s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//meshes/FL_foot_link.STL
+[0.872s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch
+[0.872s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/gazebo.launch
+[0.872s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//launch/display.launch
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//config/robot_control.yaml
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/W100_description.urdf.xacro
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs
+[0.873s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FL_leg.xacro
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RR_leg .xacro
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/RL_leg.xacro
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/legs/FR_leg.xacro
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/base_link.xacro
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros
+[0.874s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/material.xacro
+[0.875s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/mesh_macro.xacro
+[0.875s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/leg_macro.xacro
+[0.875s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/xacro/macros/inertia_macro.xacro
+[0.875s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_ros2_control.xacro
+[0.876s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad_sw.urdf
+[0.876s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description//urdf/wquad.urdf.xacro
+[0.876s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/package_run_dependencies/wquad_description
+[0.876s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/parent_prefix_path/wquad_description
+[0.876s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.sh
+[0.877s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/ament_prefix_path.dsv
+[0.877s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.sh
+[0.877s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/environment/path.dsv
+[0.877s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.bash
+[0.877s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.sh
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.zsh
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/local_setup.dsv
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.dsv
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/ament_index/resource_index/packages/wquad_description
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig.cmake
+[0.878s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/cmake/wquad_descriptionConfig-version.cmake
+[0.879s] -- Installing: /home/kybot/zhangy/my_wquad/ws/install/wquad_description/share/wquad_description/package.xml
+[0.881s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/wquad_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/wquad_description

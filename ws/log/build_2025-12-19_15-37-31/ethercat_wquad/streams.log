@@ -1,0 +1,2 @@
+[0.031s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad -- -j16 -l16
+[0.062s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ethercat_wquad -- -j16 -l16

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+
+  <material name="body_gray">
+    <color rgba="0.8 0.82 0.93 1.0"/>
+  </material>
+
+  <material name="dark_gray">
+    <color rgba="0.2 0.2 0.2 1.0"/>
+  </material>
+
+  <material name="joint_bluegray">
+    <color rgba="0.4 0.45 0.55 1.0"/>
+  </material>
+
+  <material name="pure_white">
+    <color rgba="1 1 1 1.0"/>
+  </material>
+
+  <material name="transparent_gray">
+    <color rgba="0.8 0.8 0.8 0.3"/>
+  </material>
+
+  <xacro:macro name="set_material" params="mat">
+    <material name="${mat}"/>
+  </xacro:macro>
+
+</robot>

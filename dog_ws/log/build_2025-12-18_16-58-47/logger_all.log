@@ -1,0 +1,643 @@
+[0.088s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.088s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7fc9dab6a230>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7fc9dab69ab0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7fc9dab69ab0>>, mixin_verb=('build',))
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.194s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.194s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/kybot/cjj/dog_ws'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.194s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'ros'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['cmake', 'python']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'cmake'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'python'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extensions ['python_setup_py']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control) by extension 'python_setup_py'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'ros'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['cmake', 'python']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'cmake'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'python'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extensions ['python_setup_py']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands) by extension 'python_setup_py'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/control_input_msgs) by extension 'ros'
+[0.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/commands/control_input_msgs' with type 'ros.ament_cmake' and name 'control_input_msgs'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/commands/joystick_input) by extension 'ros'
+[0.224s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/commands/joystick_input' with type 'ros.ament_cmake' and name 'joystick_input'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'ros'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['cmake', 'python']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'cmake'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'python'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extensions ['python_setup_py']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers) by extension 'python_setup_py'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/controllers/rl_quadruped_controller) by extension 'ros'
+[0.225s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/controllers/rl_quadruped_controller' with type 'ros.ament_cmake' and name 'rl_quadruped_controller'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'colcon_meta'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'ros'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['cmake', 'python']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'cmake'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'python'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extensions ['python_setup_py']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions) by extension 'python_setup_py'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'colcon_meta'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['ros']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'ros'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['cmake', 'python']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'cmake'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'python'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extensions ['python_setup_py']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky) by extension 'python_setup_py'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extension 'ignore'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extension 'ignore_ament_install'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extensions ['colcon_pkg']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extension 'colcon_pkg'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extensions ['colcon_meta']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extension 'colcon_meta'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extensions ['ros']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/descriptions/ky/kybot_description) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/descriptions/ky/kybot_description' with type 'ros.ament_cmake' and name 'kybot_description'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'ignore'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'ignore_ament_install'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['colcon_pkg']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'ros'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['cmake', 'python']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'cmake'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'python'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extensions ['python_setup_py']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares) by extension 'python_setup_py'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extensions ['ignore', 'ignore_ament_install']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extension 'ignore'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/hardwares/hardware_ky) by extension 'ros'
+[0.227s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/hardwares/hardware_ky' with type 'ros.ament_cmake' and name 'hardware_ky'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'ignore_ament_install'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['colcon_pkg']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'colcon_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['colcon_meta']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'colcon_meta'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['ros']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'ros'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['cmake', 'python']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'cmake'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'python'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extensions ['python_setup_py']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries) by extension 'python_setup_py'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extension 'ignore_ament_install'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extensions ['colcon_pkg']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extension 'colcon_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extensions ['colcon_meta']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extension 'colcon_meta'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extensions ['ros']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/controller_common) by extension 'ros'
+[0.229s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/libraries/controller_common' with type 'ros.ament_cmake' and name 'controller_common'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extensions ['ros']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(src/quadruped_ros2_control/libraries/gz_quadruped_playground) by extension 'ros'
+[0.229s] DEBUG:colcon.colcon_core.package_identification:Package 'src/quadruped_ros2_control/libraries/gz_quadruped_playground' with type 'ros.ament_cmake' and name 'gz_quadruped_playground'
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.229s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.243s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.244s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/kybot/cjj/dog_ws/install
+[0.245s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 364 installed packages in /opt/ros/humble
+[0.246s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_args' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_target' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'control_input_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.274s] DEBUG:colcon.colcon_core.verb:Building package 'control_input_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/control_input_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/control_input_msgs', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/control_input_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_args' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_target' from command line to 'None'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_clean_cache' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_clean_first' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'cmake_force_configure' from command line to 'False'
+[0.274s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'ament_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'catkin_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'gz_quadruped_playground' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.275s] DEBUG:colcon.colcon_core.verb:Building package 'gz_quadruped_playground' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/gz_quadruped_playground', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/gz_quadruped_playground', 'symlink_install': False, 'test_result_base': None}
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_target' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_clean_cache' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_clean_first' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'cmake_force_configure' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'ament_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'catkin_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'hardware_ky' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.275s] DEBUG:colcon.colcon_core.verb:Building package 'hardware_ky' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/hardware_ky', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/hardware_ky', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky', 'symlink_install': False, 'test_result_base': None}
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_target' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'kybot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.275s] DEBUG:colcon.colcon_core.verb:Building package 'kybot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/kybot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/kybot_description', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/descriptions/ky/kybot_description', 'symlink_install': False, 'test_result_base': None}
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_target' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_clean_cache' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_clean_first' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'cmake_force_configure' from command line to 'False'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'ament_cmake_args' from command line to 'None'
+[0.275s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'catkin_cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'controller_common' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.276s] DEBUG:colcon.colcon_core.verb:Building package 'controller_common' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/controller_common', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/controller_common', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/controller_common', 'symlink_install': False, 'test_result_base': None}
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_target' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_clean_cache' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_clean_first' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'cmake_force_configure' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'ament_cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'catkin_cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'joystick_input' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.276s] DEBUG:colcon.colcon_core.verb:Building package 'joystick_input' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/joystick_input', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/joystick_input', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/joystick_input', 'symlink_install': False, 'test_result_base': None}
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_target' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.276s] Level 5:colcon.colcon_core.verb:set package 'rl_quadruped_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.276s] DEBUG:colcon.colcon_core.verb:Building package 'rl_quadruped_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller', 'merge_install': False, 'path': '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller', 'symlink_install': False, 'test_result_base': None}
+[0.276s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.277s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.277s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/control_input_msgs' with build type 'ament_cmake'
+[0.277s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/control_input_msgs'
+[0.279s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.279s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.279s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.281s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/gz_quadruped_playground' with build type 'ament_cmake'
+[0.281s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/gz_quadruped_playground'
+[0.281s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.282s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.284s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky' with build type 'ament_cmake'
+[0.284s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/hardwares/hardware_ky'
+[0.284s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.284s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.289s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/descriptions/ky/kybot_description' with build type 'ament_cmake'
+[0.289s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/descriptions/ky/kybot_description'
+[0.289s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.289s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.297s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/control_input_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/control_input_msgs -- -j16 -l16
+[0.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/gz_quadruped_playground': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/gz_quadruped_playground -- -j16 -l16
+[0.302s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[0.304s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/kybot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/kybot_description -- -j16 -l16
+[0.313s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/gz_quadruped_playground' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/gz_quadruped_playground -- -j16 -l16
+[0.321s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/gz_quadruped_playground': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/gz_quadruped_playground
+[0.325s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/kybot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/kybot_description -- -j16 -l16
+[0.327s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/kybot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/kybot_description
+[0.328s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gz_quadruped_playground)
+[0.334s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground' for CMake module files
+[0.335s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground' for CMake config files
+[0.338s] Level 1:colcon.colcon_core.shell:create_environment_hook('gz_quadruped_playground', 'cmake_prefix_path')
+[0.339s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.ps1'
+[0.340s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.dsv'
+[0.341s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.sh'
+[0.341s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/gz_quadruped_playground' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/gz_quadruped_playground
+[0.343s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/bin'
+[0.343s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/lib/pkgconfig/gz_quadruped_playground.pc'
+[0.343s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/lib/python3.10/site-packages'
+[0.343s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/bin'
+[0.344s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.ps1'
+[0.345s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.dsv'
+[0.347s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.sh'
+[0.348s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.bash'
+[0.349s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.zsh'
+[0.349s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/colcon-core/packages/gz_quadruped_playground)
+[0.350s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gz_quadruped_playground)
+[0.351s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground' for CMake module files
+[0.352s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground' for CMake config files
+[0.353s] Level 1:colcon.colcon_core.shell:create_environment_hook('gz_quadruped_playground', 'cmake_prefix_path')
+[0.353s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.ps1'
+[0.353s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.dsv'
+[0.354s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/hook/cmake_prefix_path.sh'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/bin'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/lib/pkgconfig/gz_quadruped_playground.pc'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/lib/python3.10/site-packages'
+[0.355s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/bin'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.ps1'
+[0.356s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.dsv'
+[0.357s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.sh'
+[0.357s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.bash'
+[0.358s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/gz_quadruped_playground/package.zsh'
+[0.358s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/gz_quadruped_playground/share/colcon-core/packages/gz_quadruped_playground)
+[0.360s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(kybot_description)
+[0.360s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description' for CMake module files
+[0.360s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/kybot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/kybot_description
+[0.361s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description' for CMake config files
+[0.361s] Level 1:colcon.colcon_core.shell:create_environment_hook('kybot_description', 'cmake_prefix_path')
+[0.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.ps1'
+[0.362s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.dsv'
+[0.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.sh'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/bin'
+[0.363s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/lib/pkgconfig/kybot_description.pc'
+[0.364s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/lib/python3.10/site-packages'
+[0.364s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/bin'
+[0.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.ps1'
+[0.365s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.dsv'
+[0.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.sh'
+[0.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.bash'
+[0.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.zsh'
+[0.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/kybot_description/share/colcon-core/packages/kybot_description)
+[0.368s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(kybot_description)
+[0.368s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description' for CMake module files
+[0.369s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description' for CMake config files
+[0.369s] Level 1:colcon.colcon_core.shell:create_environment_hook('kybot_description', 'cmake_prefix_path')
+[0.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.ps1'
+[0.370s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.dsv'
+[0.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/hook/cmake_prefix_path.sh'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/bin'
+[0.371s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/lib/pkgconfig/kybot_description.pc'
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/lib/python3.10/site-packages'
+[0.372s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/kybot_description/bin'
+[0.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.ps1'
+[0.373s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.dsv'
+[0.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.sh'
+[0.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.bash'
+[0.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/kybot_description/share/kybot_description/package.zsh'
+[0.374s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/kybot_description/share/colcon-core/packages/kybot_description)
+[0.516s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/control_input_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/control_input_msgs -- -j16 -l16
+[0.517s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/control_input_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/control_input_msgs
+[0.552s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(control_input_msgs)
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs' for CMake module files
+[0.553s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs' for CMake config files
+[0.554s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/control_input_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/control_input_msgs
+[0.554s] Level 1:colcon.colcon_core.shell:create_environment_hook('control_input_msgs', 'cmake_prefix_path')
+[0.554s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.ps1'
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.dsv'
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.sh'
+[0.556s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib'
+[0.556s] Level 1:colcon.colcon_core.shell:create_environment_hook('control_input_msgs', 'ld_library_path_lib')
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.ps1'
+[0.557s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.dsv'
+[0.558s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.sh'
+[0.558s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/bin'
+[0.558s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib/pkgconfig/control_input_msgs.pc'
+[0.558s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib/python3.10/site-packages'
+[0.559s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/bin'
+[0.559s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.ps1'
+[0.560s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.dsv'
+[0.560s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.sh'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.bash'
+[0.561s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.zsh'
+[0.561s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/control_input_msgs/share/colcon-core/packages/control_input_msgs)
+[0.561s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(control_input_msgs)
+[0.562s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs' for CMake module files
+[0.562s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs' for CMake config files
+[0.562s] Level 1:colcon.colcon_core.shell:create_environment_hook('control_input_msgs', 'cmake_prefix_path')
+[0.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.ps1'
+[0.563s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.dsv'
+[0.563s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/cmake_prefix_path.sh'
+[0.563s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib'
+[0.563s] Level 1:colcon.colcon_core.shell:create_environment_hook('control_input_msgs', 'ld_library_path_lib')
+[0.563s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.ps1'
+[0.564s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.dsv'
+[0.564s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/hook/ld_library_path_lib.sh'
+[0.564s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/bin'
+[0.564s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib/pkgconfig/control_input_msgs.pc'
+[0.564s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/lib/python3.10/site-packages'
+[0.564s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/control_input_msgs/bin'
+[0.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.ps1'
+[0.565s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.dsv'
+[0.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.sh'
+[0.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.bash'
+[0.566s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/control_input_msgs/share/control_input_msgs/package.zsh'
+[0.566s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/control_input_msgs/share/colcon-core/packages/control_input_msgs)
+[0.566s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/controller_common' with build type 'ament_cmake'
+[0.567s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/libraries/controller_common'
+[0.567s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.567s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.569s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/joystick_input' with build type 'ament_cmake'
+[0.569s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/commands/joystick_input'
+[0.570s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.570s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.575s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/controller_common': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/controller_common -- -j16 -l16
+[0.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/joystick_input': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/joystick_input -- -j16 -l16
+[0.602s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/controller_common' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/controller_common -- -j16 -l16
+[0.603s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/controller_common': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/controller_common
+[0.605s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/joystick_input' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/joystick_input -- -j16 -l16
+[0.606s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/joystick_input': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/joystick_input
+[0.611s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller_common)
+[0.611s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common' for CMake module files
+[0.612s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common' for CMake config files
+[0.613s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller_common', 'cmake_prefix_path')
+[0.613s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.ps1'
+[0.614s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.dsv'
+[0.614s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.sh'
+[0.615s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib'
+[0.615s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller_common', 'ld_library_path_lib')
+[0.615s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.ps1'
+[0.616s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.dsv'
+[0.616s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/controller_common' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/controller_common
+[0.616s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.sh'
+[0.616s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/bin'
+[0.616s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib/pkgconfig/controller_common.pc'
+[0.617s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib/python3.10/site-packages'
+[0.617s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/bin'
+[0.617s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.ps1'
+[0.617s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.dsv'
+[0.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.sh'
+[0.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.bash'
+[0.618s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.zsh'
+[0.618s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/controller_common/share/colcon-core/packages/controller_common)
+[0.619s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller_common)
+[0.619s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common' for CMake module files
+[0.619s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common' for CMake config files
+[0.619s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller_common', 'cmake_prefix_path')
+[0.619s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.ps1'
+[0.619s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.dsv'
+[0.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/cmake_prefix_path.sh'
+[0.620s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib'
+[0.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller_common', 'ld_library_path_lib')
+[0.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.ps1'
+[0.621s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.dsv'
+[0.621s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/hook/ld_library_path_lib.sh'
+[0.621s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/bin'
+[0.621s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib/pkgconfig/controller_common.pc'
+[0.621s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/lib/python3.10/site-packages'
+[0.622s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/controller_common/bin'
+[0.622s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.ps1'
+[0.622s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.dsv'
+[0.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.sh'
+[0.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.bash'
+[0.623s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/controller_common/share/controller_common/package.zsh'
+[0.623s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/controller_common/share/colcon-core/packages/controller_common)
+[0.624s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller' with build type 'ament_cmake'
+[0.624s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller'
+[0.624s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.624s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.630s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(joystick_input)
+[0.630s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input' for CMake module files
+[0.631s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/joystick_input' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/home/kybot/cjj/dog_ws/install/controller_common:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/home/kybot/cjj/dog_ws/install/controller_common/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/joystick_input
+[0.631s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input' for CMake config files
+[0.631s] Level 1:colcon.colcon_core.shell:create_environment_hook('joystick_input', 'cmake_prefix_path')
+[0.631s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.ps1'
+[0.632s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.dsv'
+[0.633s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.sh'
+[0.633s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib'
+[0.633s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/bin'
+[0.633s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib/pkgconfig/joystick_input.pc'
+[0.634s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib/python3.10/site-packages'
+[0.634s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/bin'
+[0.634s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.ps1'
+[0.634s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.dsv'
+[0.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.sh'
+[0.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.bash'
+[0.635s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.zsh'
+[0.635s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/joystick_input/share/colcon-core/packages/joystick_input)
+[0.636s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(joystick_input)
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input' for CMake module files
+[0.636s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input' for CMake config files
+[0.636s] Level 1:colcon.colcon_core.shell:create_environment_hook('joystick_input', 'cmake_prefix_path')
+[0.637s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.ps1'
+[0.637s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.dsv'
+[0.637s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/hook/cmake_prefix_path.sh'
+[0.637s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib'
+[0.637s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/bin'
+[0.637s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib/pkgconfig/joystick_input.pc'
+[0.638s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/lib/python3.10/site-packages'
+[0.638s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/joystick_input/bin'
+[0.638s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.ps1'
+[0.638s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.dsv'
+[0.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.sh'
+[0.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.bash'
+[0.639s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/joystick_input/share/joystick_input/package.zsh'
+[0.639s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/joystick_input/share/colcon-core/packages/joystick_input)
+[0.642s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/rl_quadruped_controller -- -j16 -l16
+[0.745s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/rl_quadruped_controller -- -j16 -l16
+[0.747s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/rl_quadruped_controller
+[0.752s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rl_quadruped_controller)
+[0.752s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller' for CMake module files
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller' for CMake config files
+[0.756s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/rl_quadruped_controller
+[0.756s] Level 1:colcon.colcon_core.shell:create_environment_hook('rl_quadruped_controller', 'cmake_prefix_path')
+[0.756s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.ps1'
+[0.757s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.dsv'
+[0.758s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.sh'
+[0.758s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib'
+[0.758s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/bin'
+[0.758s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/pkgconfig/rl_quadruped_controller.pc'
+[0.759s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/python3.10/site-packages'
+[0.759s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/bin'
+[0.759s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.ps1'
+[0.760s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.dsv'
+[0.760s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.sh'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.bash'
+[0.761s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.zsh'
+[0.762s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/colcon-core/packages/rl_quadruped_controller)
+[0.762s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rl_quadruped_controller)
+[0.763s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller' for CMake module files
+[0.763s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller' for CMake config files
+[0.763s] Level 1:colcon.colcon_core.shell:create_environment_hook('rl_quadruped_controller', 'cmake_prefix_path')
+[0.763s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.ps1'
+[0.764s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.dsv'
+[0.764s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/hook/cmake_prefix_path.sh'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/bin'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/pkgconfig/rl_quadruped_controller.pc'
+[0.764s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/python3.10/site-packages'
+[0.765s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/bin'
+[0.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.ps1'
+[0.765s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.dsv'
+[0.765s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.sh'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.bash'
+[0.766s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.zsh'
+[0.766s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/colcon-core/packages/rl_quadruped_controller)
+[2.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/hardware_ky -- -j16 -l16
+[2.774s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/kybot/cjj/dog_ws/build/hardware_ky': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky
+[2.781s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hardware_ky)
+[2.781s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky' for CMake module files
+[2.783s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky' for CMake config files
+[2.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/kybot/cjj/dog_ws/build/hardware_ky' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/hardware_ky
+[2.784s] Level 1:colcon.colcon_core.shell:create_environment_hook('hardware_ky', 'cmake_prefix_path')
+[2.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.ps1'
+[2.785s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.dsv'
+[2.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.sh'
+[2.785s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib'
+[2.785s] Level 1:colcon.colcon_core.shell:create_environment_hook('hardware_ky', 'ld_library_path_lib')
+[2.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.ps1'
+[2.786s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.dsv'
+[2.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.sh'
+[2.786s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/bin'
+[2.786s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib/pkgconfig/hardware_ky.pc'
+[2.787s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib/python3.10/site-packages'
+[2.787s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/bin'
+[2.787s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.ps1'
+[2.787s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.dsv'
+[2.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.sh'
+[2.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.bash'
+[2.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.zsh'
+[2.788s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/hardware_ky/share/colcon-core/packages/hardware_ky)
+[2.789s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hardware_ky)
+[2.789s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky' for CMake module files
+[2.789s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky' for CMake config files
+[2.789s] Level 1:colcon.colcon_core.shell:create_environment_hook('hardware_ky', 'cmake_prefix_path')
+[2.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.ps1'
+[2.790s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.dsv'
+[2.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/cmake_prefix_path.sh'
+[2.790s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib'
+[2.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('hardware_ky', 'ld_library_path_lib')
+[2.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.ps1'
+[2.791s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.dsv'
+[2.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/hook/ld_library_path_lib.sh'
+[2.791s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/bin'
+[2.791s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib/pkgconfig/hardware_ky.pc'
+[2.791s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/lib/python3.10/site-packages'
+[2.791s] Level 1:colcon.colcon_core.environment:checking '/home/kybot/cjj/dog_ws/install/hardware_ky/bin'
+[2.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.ps1'
+[2.792s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.dsv'
+[2.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.sh'
+[2.793s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.bash'
+[2.793s] INFO:colcon.colcon_core.shell:Creating package script '/home/kybot/cjj/dog_ws/install/hardware_ky/share/hardware_ky/package.zsh'
+[2.793s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/kybot/cjj/dog_ws/install/hardware_ky/share/colcon-core/packages/hardware_ky)
+[2.793s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.793s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.793s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.794s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.800s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.800s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.800s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.805s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.805s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/cjj/dog_ws/install/local_setup.ps1'
+[2.806s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kybot/cjj/dog_ws/install/_local_setup_util_ps1.py'
+[2.808s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/cjj/dog_ws/install/setup.ps1'
+[2.812s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/cjj/dog_ws/install/local_setup.sh'
+[2.813s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/kybot/cjj/dog_ws/install/_local_setup_util_sh.py'
+[2.815s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/cjj/dog_ws/install/setup.sh'
+[2.817s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/cjj/dog_ws/install/local_setup.bash'
+[2.818s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/cjj/dog_ws/install/setup.bash'
+[2.821s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/kybot/cjj/dog_ws/install/local_setup.zsh'
+[2.821s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/kybot/cjj/dog_ws/install/setup.zsh'

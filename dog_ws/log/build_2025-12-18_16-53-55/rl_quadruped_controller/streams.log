@@ -1,0 +1,98 @@
+[0.009s] Invoking command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/rl_quadruped_controller -- -j16 -l16
+[0.136s] [ 11%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/RlQuadrupedController.cpp.o[0m
+[0.136s] [ 22%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/FSM/StateFixedStand.cpp.o[0m
+[0.139s] [ 44%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/FSM/StateRL.cpp.o[0m
+[0.139s] [ 44%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/control/Estimator.cpp.o[0m
+[0.139s] [ 55%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/control/LowPassFilter.cpp.o[0m
+[0.141s] [ 66%] [32mBuilding CXX object CMakeFiles/rl_quadruped_controller.dir/src/robot/QuadrupedRobot.cpp.o[0m
+[9.752s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[9.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[9.752s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[9.752s]                  from [01m[K/opt/ros/humble/include/rclcpp_lifecycle/rclcpp_lifecycle/lifecycle_node.hpp:55[m[K,
+[9.752s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/include/rl_quadruped_controller/control/CtrlComponent.h:9[m[K,
+[9.752s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/include/rl_quadruped_controller/FSM/StateRL.h:9[m[K,
+[9.752s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/FSM/StateRL.cpp:5[m[K:
+[9.752s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/FSM/StateRL.cpp:[m[K In member function ‘[01m[Kvoid StateRL::getState()[m[K’:
+[9.752s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/FSM/StateRL.cpp:377:68:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[9.753s]   377 |         RCLCPP_INFO(rclcpp::get_logger("rl_quadruped_controller"), [01;35m[K"get value :%d "[m[K, [32m[Kctrl_interfaces_.joint_position_state_interface_[i].get().get_value()[m[K);
+[9.753s]       |                                                                    [01;35m[K^~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[9.753s]       |                                                                                                                                                         [32m[K|[m[K
+[9.753s]       |                                                                                                                                                         [32m[Kdouble[m[K
+[9.753s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/FSM/StateRL.cpp:377:81:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[9.753s]   377 |         RCLCPP_INFO(rclcpp::get_logger("rl_quadruped_controller"), "get value :[01;36m[K%d[m[K ", ctrl_interfaces_.joint_position_state_interface_[i].get().get_value());
+[9.753s]       |                                                                                [01;36m[K~^[m[K
+[9.753s]       |                                                                                 [01;36m[K|[m[K
+[9.753s]       |                                                                                 [01;36m[Kint[m[K
+[9.753s]       |                                                                                [32m[K%f[m[K
+[10.339s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[10.339s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[10.340s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[10.340s]                  from [01m[K/opt/ros/humble/include/controller_interface/controller_interface_base.hpp:28[m[K,
+[10.340s]                  from [01m[K/opt/ros/humble/include/controller_interface/controller_interface.hpp:22[m[K,
+[10.340s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.h:3[m[K,
+[10.340s]                  from [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:5[m[K:
+[10.340s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:[m[K In member function ‘[01m[Kvirtual controller_interface::return_type rl_quadruped_controller::RlQuadrupedController::update(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[10.340s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:86:63:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[10.340s]    86 |                         RCLCPP_INFO(get_node()->get_logger(), [01;35m[K"get value :%d "[m[K, [32m[Kctrl_interfaces_.joint_position_state_interface_[i].get().get_value()[m[K);
+[10.340s]       |                                                               [01;35m[K^~~~~~~~~~~~~~~~[m[K  [32m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[10.340s]       |                                                                                                                                                    [32m[K|[m[K
+[10.340s]       |                                                                                                                                                    [32m[Kdouble[m[K
+[10.340s] [01m[K/home/kybot/cjj/dog_ws/src/quadruped_ros2_control/controllers/rl_quadruped_controller/src/RlQuadrupedController.cpp:86:76:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[10.340s]    86 |                         RCLCPP_INFO(get_node()->get_logger(), "get value :[01;36m[K%d[m[K ", ctrl_interfaces_.joint_position_state_interface_[i].get().get_value());
+[10.341s]       |                                                                           [01;36m[K~^[m[K
+[10.341s]       |                                                                            [01;36m[K|[m[K
+[10.341s]       |                                                                            [01;36m[Kint[m[K
+[10.341s]       |                                                                           [32m[K%f[m[K
+[25.966s] [ 77%] [32m[1mLinking CXX shared library librl_quadruped_controller.so[0m
+[27.227s] [100%] Built target rl_quadruped_controller
+[27.231s] Invoked command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --build /home/kybot/cjj/dog_ws/build/rl_quadruped_controller -- -j16 -l16
+[27.233s] Invoking command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/rl_quadruped_controller
+[27.235s] -- Install configuration: "Release"
+[27.235s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/rl_quadruped_controller.xml
+[27.235s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/FSM
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/FSM/StateFixedStand.h
+[27.236s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/FSM/StateRL.h
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/control
+[27.236s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/control/LowPassFilter.h
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/control/Estimator.h
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/control/CtrlComponent.h
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/robot
+[27.236s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/robot/QuadrupedRobot.h
+[27.236s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/include/rl_quadruped_controller/rl_quadruped_controller/robot/RobotLeg.h
+[27.237s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/rl_quadruped_controller/librl_quadruped_controller.so
+[27.238s] -- Set non-toolchain portion of runtime path of "/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib/rl_quadruped_controller/librl_quadruped_controller.so" to ""
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller//launch
+[27.239s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller//launch/ky.launch.py
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/library_path.sh
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/library_path.dsv
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/ament_index/resource_index/package_run_dependencies/rl_quadruped_controller
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/ament_index/resource_index/parent_prefix_path/rl_quadruped_controller
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/ament_prefix_path.sh
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/ament_prefix_path.dsv
+[27.239s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/path.sh
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/environment/path.dsv
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/local_setup.bash
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/local_setup.sh
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/local_setup.zsh
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/local_setup.dsv
+[27.240s] -- Installing: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.dsv
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/ament_index/resource_index/packages/rl_quadruped_controller
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/rl_quadruped_controller
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/export_rl_quadruped_controllerExport.cmake
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/export_rl_quadruped_controllerExport-release.cmake
+[27.240s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+[27.241s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/ament_cmake_export_targets-extras.cmake
+[27.241s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/rl_quadruped_controllerConfig.cmake
+[27.241s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/cmake/rl_quadruped_controllerConfig-version.cmake
+[27.241s] -- Up-to-date: /home/kybot/cjj/dog_ws/install/rl_quadruped_controller/share/rl_quadruped_controller/package.xml
+[27.242s] Invoked command in '/home/kybot/cjj/dog_ws/build/rl_quadruped_controller' returned '0': CMAKE_PREFIX_PATH=/home/kybot/cjj/dog_ws/install/controller_common:/home/kybot/cjj/dog_ws/install/control_input_msgs:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller:/home/kybot/cjj/dog_ws/install/kybot_description:/home/kybot/cjj/dog_ws/install/joystick_input:/home/kybot/cjj/dog_ws/install/hardware_ky:/home/kybot/cjj/dog_ws/install/gz_quadruped_playground:/opt/openrobots:/opt/unitree_robotics:/opt/openrobots:/opt/unitree_robotics:/opt/ros/humble LD_LIBRARY_PATH=/home/kybot/cjj/dog_ws/install/controller_common/lib:/home/kybot/cjj/dog_ws/install/control_input_msgs/lib:/home/kybot/cjj/dog_ws/install/rl_quadruped_controller/lib:/home/kybot/cjj/dog_ws/install/hardware_ky/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/opt/openrobots/lib:/home/kybot/cjj/libtorch/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/home/kybot/.mujoco/mujoco-3.3.3/bin:/home/kybot/.mujoco/mujoco-3.3.3/bin /usr/local/bin/cmake --install /home/kybot/cjj/dog_ws/build/rl_quadruped_controller

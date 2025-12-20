@@ -1,0 +1,6 @@
+[0.025s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16
+[0.068s] [ 25%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/main.cpp.o[0m
+[0.069s] [ 50%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/forsense.cpp.o[0m
+[0.282s] [ 75%] [32m[1mLinking CXX executable forsense_imu[0m
+[0.321s] [100%] Built target forsense_imu
+[0.326s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16

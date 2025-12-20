@@ -1,0 +1,24 @@
+[0.016s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/forsense_imu
+[0.104s] -- The C compiler identification is GNU 11.4.0
+[0.158s] -- The CXX compiler identification is GNU 11.4.0
+[0.167s] -- Detecting C compiler ABI info
+[0.232s] -- Detecting C compiler ABI info - done
+[0.254s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.254s] -- Detecting C compile features
+[0.255s] -- Detecting C compile features - done
+[0.264s] -- Detecting CXX compiler ABI info
+[0.336s] -- Detecting CXX compiler ABI info - done
+[0.360s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.360s] -- Detecting CXX compile features
+[0.361s] -- Detecting CXX compile features - done
+[0.367s] -- Configuring done (0.3s)
+[0.370s] -- Generating done (0.0s)
+[0.371s] -- Build files have been written to: /home/kybot/zhangy/my_wquad/ws/build/forsense_imu
+[0.374s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake /home/kybot/zhangy/my_wquad/ws/src/drivers/forsense_imu -DCMAKE_INSTALL_PREFIX=/home/kybot/zhangy/my_wquad/ws/install/forsense_imu
+[0.376s] Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16
+[0.400s] [ 25%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/serial_port.cpp.o[0m
+[0.400s] [ 75%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/main.cpp.o[0m
+[0.400s] [ 75%] [32mBuilding CXX object CMakeFiles/forsense_imu.dir/src/forsense.cpp.o[0m
+[0.624s] [100%] [32m[1mLinking CXX executable forsense_imu[0m
+[0.654s] [100%] Built target forsense_imu
+[0.660s] Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/forsense_imu' returned '0': /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/forsense_imu -- -j16 -l16

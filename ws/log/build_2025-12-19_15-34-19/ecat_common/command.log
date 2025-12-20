@@ -1,0 +1,4 @@
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ecat_common -- -j16 -l16
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --build /home/kybot/zhangy/my_wquad/ws/build/ecat_common -- -j16 -l16
+Invoking command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/ecat_common
+Invoked command in '/home/kybot/zhangy/my_wquad/ws/build/ecat_common' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/local/bin/cmake --install /home/kybot/zhangy/my_wquad/ws/build/ecat_common
